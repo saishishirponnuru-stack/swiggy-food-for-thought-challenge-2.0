@@ -1,0 +1,35 @@
+import fs from 'node:fs';
+import { chromium, expect } from '@playwright/test';
+const browser=await chromium.launch({headless:true});
+const context=await browser.newContext({viewport:{width:1440,height:1000}});
+const page=await context.newPage();
+const pageErrors=[];
+page.on('pageerror',error=>pageErrors.push(error.message));
+try {
+ const response=await page.goto('http://127.0.0.1:5173/');
+ await expect(page.getByRole('heading',{name:'Less waiting. More break.'})).toBeVisible();
+ await expect(page.getByRole('heading',{name:'Masala dosa',exact:true})).toBeVisible();
+ await expect(page.getByRole('button',{name:'Add Masala dosa',exact:true})).toBeEnabled();
+ const menuCards=await page.locator('.food-image').count();
+ await page.screenshot({path:'docs/qa/phase2-home.png',fullPage:true});
+ await page.goto('http://127.0.0.1:5173/login');
+ await page.getByLabel('Demo email').fill('student@campus.test');
+ await page.getByLabel('Password',{exact:true}).fill('CampusDemo!2026');
+ await page.getByRole('button',{name:'Sign in',exact:true}).click();
+ await page.waitForURL('**/profile');
+ await expect(page.getByRole('heading',{name:'student@campus.test',exact:true})).toBeVisible();
+ const cookies=await context.cookies();
+ const sessionCookiePresent=cookies.some(cookie=>cookie.name.includes('auth-token') && cookie.httpOnly);
+ expect(sessionCookiePresent).toBe(true);
+ await page.goto('http://127.0.0.1:5173/orders');
+ await expect(page.getByRole('status').filter({hasText:'Live updates'})).toBeVisible();
+ await page.goto('http://127.0.0.1:5173/profile');
+ await page.getByRole('button',{name:'Sign out',exact:true}).click();
+ await page.waitForURL('http://127.0.0.1:5173/');
+ await page.goto('http://127.0.0.1:5173/profile');
+ await expect(page.getByRole('link',{name:'Sign in to campus',exact:true})).toBeVisible();
+ expect(pageErrors).toEqual([]);
+ const result={checkedAt:new Date().toISOString(),browser:'Playwright Chromium (automated headless smoke only; user-visible browser not opened)',homepageHttpStatus:response.status(),catalogueCards:menuCards,catalogueHydrated:true,loginViaApplicationForm:'pass',httpOnlySessionCookie:true,ordersPrivateRealtime:'Live updates',signOut:'pass',pageErrors,ordersOrCommerceMutated:false};
+ fs.writeFileSync('.local/phase2-browser.json',JSON.stringify(result,null,2));
+ console.log(JSON.stringify(result,null,2));
+}finally{await context.close();await browser.close();}

@@ -1,0 +1,9 @@
+import fs from 'node:fs';import path from 'node:path';
+const files=['README.md',...['STATUS','PHASE_II_AUDIT','PHASE_II_PLAN','PHASE_II_ACCEPTANCE','PHASE_II_IMPLEMENTATION_REPORT','PHASE_II_QA','PHASE_II_ENGINEERING','DESIGN_SYSTEM','ASSET_PROVENANCE','QA','ARCHITECTURE','DATA_MODEL','DECISIONS','DEMO_GUIDE','MCP_SETUP'].map(n=>'docs/'+n+'.md')];
+const broken=[];let links=0;
+for(const file of files){const source=fs.readFileSync(file,'utf8');for(const match of source.matchAll(/\]\(([^)]+)\)/g)){let target=match[1].replace(/^<|>$/g,'');if(/^(https?:|file:|#)/.test(target))continue;target=target.split('#')[0];if(!target)continue;links++;const resolved=path.resolve(path.dirname(file),decodeURIComponent(target));if(!fs.existsSync(resolved))broken.push({file,target});}}
+if(broken.length){console.log(broken);throw Error('Broken local documentation links');}
+const summaries={};for(const phase of ['before','after','final']){const data=JSON.parse(fs.readFileSync('docs/qa/phase-ii/performance-'+phase+'.json'));summaries[phase]={};for(const role of ['anonymous','student']){const records=data.records.filter(r=>r.role===role);summaries[phase][role]={};for(const key of ['ttfb','domContentLoaded','lcp','cls','jsTransfer','imageTransfer','totalTransfer','searchLatency']){const numbers=records.map(r=>r[key]).sort((a,b)=>a-b);summaries[phase][role][key]=numbers[1];}}}
+console.log(JSON.stringify({localLinks:links,broken:0,performanceMedians:summaries},null,2));
+const finalPath='docs/qa/phase-ii/performance-final.json',final=JSON.parse(fs.readFileSync(finalPath));final.cohort={activeConsumerFoods:52,beforeAfterComparison:false,backgroundWork:'Local typecheck overlapped the initial portion of the final sample; no production-load or speedup inference.'};fs.writeFileSync(finalPath,JSON.stringify(final,null,2));
+fs.writeFileSync('docs/qa/phase-ii/documentation-check.json',JSON.stringify({at:new Date().toISOString(),files,localLinks:links,broken:0},null,2));

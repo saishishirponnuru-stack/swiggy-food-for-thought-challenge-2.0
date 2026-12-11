@@ -1,0 +1,4 @@
+import fs from 'node:fs';const edit=(p,f)=>fs.writeFileSync(p,f(fs.readFileSync(p,'utf8')));
+edit('src/lib/components/FoodDetail.svelte',s=>s.replace("let saved=$state(false)","let hydrated=$state(false);let saved=$state(false)").replace('saved=favourite;','saved=favourite;hydrated=true;').replace('disabled={busy||','disabled={!hydrated||busy||').replace('<button class="secondary" onclick={save}>','<button class="secondary" disabled={!hydrated} onclick={save}>'));
+edit('tests/e2e/extended.spec.ts',s=>s.replace("if((await favourite.innerText())", "await expect(favourite).toBeEnabled();if((await favourite.innerText())"));
+edit('src/lib/styles/app.css',s=>s+'\n@media(max-width:760px){.concept{line-height:1.6}.concept>span:last-child{white-space:nowrap}.hero-copy .primary{white-space:normal;text-align:left}}\n');

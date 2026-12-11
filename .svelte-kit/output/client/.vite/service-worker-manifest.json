@@ -1,0 +1,8 @@
+{
+  "src/service-worker/index.ts": {
+    "file": "service-worker.js",
+    "name": "service-worker",
+    "src": "src/service-worker/index.ts",
+    "isEntry": true
+  }
+}

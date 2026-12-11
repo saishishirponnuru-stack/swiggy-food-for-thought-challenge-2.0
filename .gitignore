@@ -1,47 +1,20 @@
-node_modules/
-.svelte-kit/
-build/
 .env
 .env.*
 !.env.example
-test-results/
-playwright-report/
-supabase/.temp/
-supabase/.branches/
-.local/
-# Dependencies
-
-# SvelteKit and build outputs
-.vercel/
-.output/
-.vite/
-dist/
-coverage/
-# Environment variables and secrets
-.env*
+*.pem
+*.key
 secrets/
 credentials/
-service-account*.json
-*-service-account*.json
-# Local databases and Supabase temporary data
-supabase/.env
+node_modules/
+dist/
+build/
+.venv/
+venv/
+__pycache__/
+*.pyc
 *.db
 *.sqlite
 *.sqlite3
-*.dump
-# Certificates and private keys
-*.pem
-*.key
-*.p12
-*.pfx
-id_rsa*
-id_ed25519*
-# Logs and caches
-*.log
-npm-debug.log*
-yarn-debug.log*
-pnpm-debug.log*
-.cache/
-# Operating system files
 .DS_Store
 Thumbs.db
+coverage/

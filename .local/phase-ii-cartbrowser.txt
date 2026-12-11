@@ -1,0 +1,9 @@
+
+Running 2 tests using 1 worker
+
+  ok 1 [chromium] › tests\e2e\phase-ii.spec.ts:111:1 › ADD becomes a stepper; rapid deltas, route navigation, reload and another tab preserve exact quantities (3.6s)
+  ok 2 [chromium] › tests\e2e\phase-ii.spec.ts:187:1 › an unconfirmed cart update survives reload and replays the same nonce exactly once (1.5s)
+
+  2 passed (7.2s)
+(node:20472) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)

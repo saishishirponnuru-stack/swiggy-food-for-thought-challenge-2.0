@@ -1,0 +1,5 @@
+
+Loading svelte-check in workspace: c:\Users\saish\SwiggyCampus
+Getting Svelte diagnostics...
+
+svelte-check found 0 errors and 0 warnings

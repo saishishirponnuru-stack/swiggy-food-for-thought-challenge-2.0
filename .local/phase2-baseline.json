@@ -1,0 +1,133 @@
+{
+  "capturedAt": "2026-12-02T17:04:38.294Z",
+  "envHash": "9ce68269cd6895c54448ad5a18e0a516dd8aa76463fba35cf3424a74516aaabc",
+  "envPresence": {
+    "DEMO_MODE": true,
+    "SUPABASE_URL": true,
+    "SUPABASE_ANON_KEY": true,
+    "SUPABASE_SERVICE_ROLE_KEY": true,
+    "DEMO_PAYMENT_SECRET": true,
+    "ORIGIN": true
+  },
+  "envKeys": [
+    "DEMO_MODE",
+    "SUPABASE_URL",
+    "SUPABASE_ANON_KEY",
+    "SUPABASE_SERVICE_ROLE_KEY",
+    "DEMO_PAYMENT_SECRET",
+    "ORIGIN"
+  ],
+  "paymentSecretFormatValid": true,
+  "url": "http://127.0.0.1:56321",
+  "origin": "http://127.0.0.1:5173",
+  "counts": {
+    "users": 11,
+    "orders": 63,
+    "menu_items": 11,
+    "stock_ledger": 125,
+    "memberships": 11,
+    "migrations": 11
+  },
+  "containers": [
+    {
+      "name": "supabase_db_SwiggyCampus",
+      "id": "71414febc350ca380d7e0921f3e29a781f1d77c1a086c1ba8842d41c4d2698bf",
+      "state": "running",
+      "health": "healthy",
+      "bindings": {
+        "5432/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "56322"
+          }
+        ]
+      },
+      "mounts": [
+        {
+          "type": "volume",
+          "name": "supabase_db_SwiggyCampus",
+          "source": "/var/lib/docker/volumes/supabase_db_SwiggyCampus/_data",
+          "destination": "/var/lib/postgresql/data"
+        }
+      ],
+      "networks": [
+        "campus_private_local"
+      ]
+    },
+    {
+      "name": "supabase_kong_SwiggyCampus",
+      "id": "c25651bcd2c3dd782020ad99591ed3c893aead65324cfb82ac78b3272f2f4285",
+      "state": "running",
+      "health": "healthy",
+      "bindings": {
+        "8000/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "56321"
+          }
+        ]
+      },
+      "mounts": [],
+      "networks": [
+        "campus_private_local"
+      ]
+    },
+    {
+      "name": "supabase_rest_SwiggyCampus",
+      "id": "77408439007daff3cd0b1982c20041974da307c8b780e9989e79143920556e83",
+      "state": "running",
+      "health": "not-configured",
+      "bindings": {},
+      "mounts": [],
+      "networks": [
+        "campus_private_local"
+      ]
+    },
+    {
+      "name": "supabase_realtime_SwiggyCampus",
+      "id": "f66ca831ca0ed3685932382a84945e41fd0cceb8ec7a73fff434054a60df7248",
+      "state": "running",
+      "health": "healthy",
+      "bindings": {},
+      "mounts": [],
+      "networks": [
+        "campus_private_local"
+      ]
+    },
+    {
+      "name": "supabase_auth_SwiggyCampus",
+      "id": "c4e72fd5f4dae7802df26cdc13be4c674208f27935382d4cbe458b814cbba152",
+      "state": "running",
+      "health": "healthy",
+      "bindings": {},
+      "mounts": [],
+      "networks": [
+        "campus_private_local"
+      ]
+    }
+  ],
+  "network": {
+    "name": "campus_private_local",
+    "id": "03dd17977d6768ed511be46e5ff6916c9959694d873281ca2c7b6bd4869123be",
+    "options": {
+      "com.docker.network.bridge.host_binding_ipv4": "127.0.0.1",
+      "com.docker.network.enable_ipv4": "true",
+      "com.docker.network.enable_ipv6": "false"
+    }
+  },
+  "migrationFiles": {
+    "20261201173648_campus_core.sql": "87384fdf2f5a04f3b83b043a4e593d6539bb9e3c06029f8e1b04c09d2516ba5a",
+    "20261201175730_demo_clock.sql": "a90089495e50141a8b65f0f87e6ac037d5a905a53e60e971d5cf045f11b5c17f",
+    "20261201180028_transaction_fixes.sql": "3f2abccbb6923495fd09a6ada3fd2db2bc32a8089f6687ebe15093ccdee562d0",
+    "20261201180158_packing_interval_fix.sql": "1266db20e8220a032460be045250ba119d9af9bfef38550c546dd4181f3b7c1f",
+    "20261201181658_campus_extensions.sql": "1aa17854df7001134290981c3b30fc2cb1996702f3bd6585d7a76e002c1c80a1",
+    "20261201182440_signed_demo_payments_and_expiry.sql": "012bd4f1c419c0432f96b957bc24dec530b65cffbfca24cf047634c1903a03a5",
+    "20261201182936_menu_import_and_capacity.sql": "b1e5fc3381c371bdf51b9021da0a104157ca5897b9985d3f5c0029b9c786acba",
+    "20261201183258_tenant_relationship_guards.sql": "4b7708272f3c03a9decfb3723ea0329a05a9b7902dc63da92758dea870928d7f",
+    "20261201183906_preparation_and_collection_bounds.sql": "759090906fe9a7c78d2a0bd6bedeb713940513b51d12c9b0375be6d40bf230b0",
+    "20261201185903_admission_error_and_pickup_collision_handling.sql": "89283e13cecfa8d7748bff218c17fc3feb75484f1810e5b6275a87683ddde9bd",
+    "20261201191815_unique_public_display_tokens.sql": "dae837f6f9a1d07dbd6f46eedcc8528f6d6a16cc8ff52d779afb52f478f4ad30"
+  },
+  "packageLockHash": "75d40f283e7acb7ee7732d4a5ecc3f181b7c1e0e285dee7e433966557146314b",
+  "configHash": "6ed13ef98a18071047e411a49c7b65de3111f3479cfb7b4107c85bbc851675cc"
+}

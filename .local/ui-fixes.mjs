@@ -1,0 +1,3 @@
+import fs from 'node:fs';
+for(const file of ['src/lib/components/Tickets.svelte','src/lib/components/Catalogue.svelte']){let text=fs.readFileSync(file,'utf8');text=text.replaceAll('disabled={busy===order.id','disabled={!hydrated||busy===order.id').replaceAll('disabled={job.done||busy','disabled={!hydrated||job.done||busy').replaceAll('disabled={!item.stock||','disabled={!hydrated||!item.stock||');fs.writeFileSync(file,text);}
+for(const file of ['src/lib/server/operations.ts','src/routes/food/budget/+page.server.ts','src/routes/food/quickpick/+page.server.ts']){let text=fs.readFileSync(file,'utf8');text=text.replaceAll("from('menu_items').select('*')","from('menu_items').select('*').neq('category','QA')");fs.writeFileSync(file,text);}

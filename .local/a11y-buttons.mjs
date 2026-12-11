@@ -1,0 +1,4 @@
+import fs from 'node:fs';const edit=(p,f)=>fs.writeFileSync(p,f(fs.readFileSync(p,'utf8')));
+edit('src/lib/components/Catalogue.svelte',s=>s.replace('class:chosen={category===c} onclick','class:chosen={category===c} aria-pressed={category===c} onclick').replace('class:chosen={veg} class="filter"','class:chosen={veg} aria-pressed={veg} class="filter"').replace('class:active={category===c} onclick','class:active={category===c} aria-pressed={category===c} onclick'));
+edit('src/routes/checkout/+page.svelte',s=>s.replace('class:selected={(selected||data.slots[0])===slot} onclick','class:selected={(selected||data.slots[0])===slot} aria-pressed={(selected||data.slots[0])===slot} onclick'));
+edit('src/lib/styles/app.css',s=>s+'\n.add{min-height:44px}.stepper button{min-width:44px}.header nav>.account{min-width:44px}\n');

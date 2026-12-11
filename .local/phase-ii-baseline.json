@@ -1,0 +1,23 @@
+{
+  "business_time": "2026-12-03T03:16:33.212Z",
+  "vendor": {
+    "id": "10000000-0000-4000-8000-000000000001",
+    "campus_id": "00000000-0000-4000-8000-000000000001",
+    "name": "Campus Canteen",
+    "open_minute": 540,
+    "close_minute": 1050,
+    "working_days": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "holidays": [],
+    "paused": false,
+    "max_ready_hold_minutes": 10
+  },
+  "orders": "64",
+  "accounts": "11"
+}

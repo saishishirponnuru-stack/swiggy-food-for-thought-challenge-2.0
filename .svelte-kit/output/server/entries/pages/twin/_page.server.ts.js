@@ -1,0 +1,13 @@
+import { n as requireUser } from "../../../chunks/api.js";
+// src/routes/twin/+page.server.ts
+async function load({ locals }) {
+	requireUser(locals, [
+		"manager",
+		"admin",
+		"operator"
+	]);
+	return {};
+}
+export { load };
+
+//# sourceMappingURL=_page.server.ts.js.map

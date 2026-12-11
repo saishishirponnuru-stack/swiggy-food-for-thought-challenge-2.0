@@ -1,0 +1,134 @@
+{
+	"/": [
+		"src/routes/+page.server.ts",
+		"src/routes/+layout.server.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/api/action": [
+		"src/routes/api/action/+server.ts"
+	],
+	"/api/cart": [
+		"src/routes/api/cart/+server.ts"
+	],
+	"/api/clock": [
+		"src/routes/api/clock/+server.ts"
+	],
+	"/api/health": [
+		"src/routes/api/health/+server.ts"
+	],
+	"/api/mcp-fixture": [
+		"src/routes/api/mcp-fixture/+server.ts"
+	],
+	"/api/realtime": [
+		"src/routes/api/realtime/+server.ts"
+	],
+	"/beyond-campus": [
+		"src/routes/beyond-campus/+page.server.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/campus": [
+		"src/routes/+layout.server.ts"
+	],
+	"/campus/map": [
+		"src/routes/+layout.server.ts"
+	],
+	"/cart": [
+		"src/routes/cart/+page.server.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/checkout": [
+		"src/routes/checkout/+page.server.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/control": [
+		"src/routes/control/+page.server.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/control/economics": [
+		"src/routes/control/economics/+page.server.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/demo": [
+		"src/routes/demo/+page.server.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/demo/start": [
+		"src/routes/demo/start/+page.server.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/display": [
+		"src/routes/display/+page.server.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/explore": [
+		"src/routes/explore/+page.server.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/food/budget": [
+		"src/routes/food/budget/+page.server.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/food/drops": [
+		"src/routes/food/drops/+page.server.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/food/quickpick": [
+		"src/routes/food/quickpick/+page.server.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/kitchen": [
+		"src/routes/kitchen/+page.server.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/login": [
+		"src/routes/login/+page.server.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/manifest.webmanifest": [
+		"src/routes/manifest.webmanifest/+server.ts"
+	],
+	"/orders": [
+		"src/routes/orders/+page.server.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/orders/[id]": [
+		"src/routes/orders/[id]/+page.server.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/orders/[id]/pickup": [
+		"src/routes/orders/[id]/pickup/+page.server.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/partner/[section]": [
+		"src/routes/partner/[section]/+page.server.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/pickup-terminal": [
+		"src/routes/pickup-terminal/+page.server.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/profile": [
+		"src/routes/profile/+page.server.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/rewards": [
+		"src/routes/rewards/+page.server.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/together": [
+		"src/routes/together/+page.server.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/together/[code]": [
+		"src/routes/together/[code]/+page.server.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/twin": [
+		"src/routes/twin/+page.server.ts",
+		"src/routes/+layout.server.ts"
+	],
+	"/vendor/[slug]": [
+		"src/routes/vendor/[slug]/+page.server.ts",
+		"src/routes/+layout.server.ts"
+	]
+}

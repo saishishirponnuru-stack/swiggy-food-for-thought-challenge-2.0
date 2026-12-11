@@ -1,0 +1,1 @@
+var e=class extends Error{status;constructor(e,t){super(e),this.status=t}};async function t(t,n){let r=await fetch(`/api/action`,{method:`POST`,headers:{"Content-Type":`application/json`},body:JSON.stringify({action:t,payload:n})}),i=await r.json();if(!r.ok)throw new e(i.message??`Request failed.`,r.status);return i}export{t as n,e as t};

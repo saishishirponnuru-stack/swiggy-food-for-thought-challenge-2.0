@@ -1,0 +1,14 @@
+import fs from 'node:fs';
+import pg from 'pg';
+const services=JSON.parse(fs.readFileSync('.local/phase2-services.json','utf8'));
+const browser=JSON.parse(fs.readFileSync('.local/phase2-browser.json','utf8'));
+const sql=new pg.Client({connectionString:'postgresql://postgres:postgres@127.0.0.1:56322/postgres'});
+await sql.connect();
+const {rows}=await sql.query('select version from supabase_migrations.schema_migrations order by version');
+await sql.end();
+const files=fs.readdirSync('supabase/migrations').filter(f=>f.endsWith('.sql')).map(f=>f.split('_')[0]).sort();
+const migrationVersionsMatch=JSON.stringify(rows.map(r=>r.version))===JSON.stringify(files);
+if(!migrationVersionsMatch)throw Error('Migration version sets differ');
+const record={recordedAt:new Date().toISOString(),scope:'Phase II startup and read-only smoke; no product changes',commands:['npm.cmd run db:start','npm.cmd run dev -- --port 5173 --strictPort'],dependencyInstallRun:false,databaseResetRun:false,seedRun:false,migrationApplicationRun:false,migrationVersionsMatch,services,browser,userVisibleBrowser:{opened:false,errors:['Integrated open_browser_page failed','Computer Use browser access host unavailable','Default Windows browser launch rejected by automatic approval review: blocked by policy']}};
+fs.writeFileSync('docs/qa/phase2-startup.json',JSON.stringify(record,null,2)+'\n');
+console.log(JSON.stringify({migrationVersionsMatch,phase2EvidenceSaved:true}));

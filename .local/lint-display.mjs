@@ -1,0 +1,1 @@
+import fs from 'node:fs';const p='src/routes/display/+page.svelte';fs.writeFileSync(p,fs.readFileSync(p,'utf8').replace("data.fetched;if(typeof performance", "const snapshot=data.fetched;if(snapshot&&typeof performance"));

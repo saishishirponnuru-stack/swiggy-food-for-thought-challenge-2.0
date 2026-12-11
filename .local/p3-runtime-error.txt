@@ -1,0 +1,47 @@
+Campus operation rejected { action: 'group_get', code: 'GROUP_MEMBERSHIP_REQUIRED' }
+Campus operation rejected { action: 'group_get', code: 'GROUP_NOT_FOUND_OR_EXPIRED' }
+Campus operation rejected { action: 'group_get', code: 'GROUP_NOT_FOUND_OR_EXPIRED' }
+AuthApiError: Invalid Refresh Token: Refresh Token Not Found
+    at handleError (C:\Users\saish\SwiggyCampus\node_modules\@supabase\auth-js\dist\main\lib\fetch.js:88:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async _handleRequest (C:\Users\saish\SwiggyCampus\node_modules\@supabase\auth-js\dist\main\lib\fetch.js:133:9)
+    at async _request (C:\Users\saish\SwiggyCampus\node_modules\@supabase\auth-js\dist\main\lib\fetch.js:113:18)
+    at async C:\Users\saish\SwiggyCampus\node_modules\@supabase\auth-js\dist\main\GoTrueClient.js:4098:24
+    at async C:\Users\saish\SwiggyCampus\node_modules\@supabase\auth-js\dist\main\lib\helpers.js:220:36 {
+  __isAuthError: true,
+  status: 400,
+  code: 'refresh_token_not_found'
+}
+AuthApiError: Invalid Refresh Token: Refresh Token Not Found
+    at handleError (C:\Users\saish\SwiggyCampus\node_modules\@supabase\auth-js\dist\main\lib\fetch.js:88:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async _handleRequest (C:\Users\saish\SwiggyCampus\node_modules\@supabase\auth-js\dist\main\lib\fetch.js:133:9)
+    at async _request (C:\Users\saish\SwiggyCampus\node_modules\@supabase\auth-js\dist\main\lib\fetch.js:113:18)
+    at async C:\Users\saish\SwiggyCampus\node_modules\@supabase\auth-js\dist\main\GoTrueClient.js:4098:24
+    at async C:\Users\saish\SwiggyCampus\node_modules\@supabase\auth-js\dist\main\lib\helpers.js:220:36 {
+  __isAuthError: true,
+  status: 400,
+  code: 'refresh_token_not_found'
+}
+AuthApiError: Invalid Refresh Token: Refresh Token Not Found
+    at handleError (C:\Users\saish\SwiggyCampus\node_modules\@supabase\auth-js\dist\main\lib\fetch.js:88:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async _handleRequest (C:\Users\saish\SwiggyCampus\node_modules\@supabase\auth-js\dist\main\lib\fetch.js:133:9)
+    at async _request (C:\Users\saish\SwiggyCampus\node_modules\@supabase\auth-js\dist\main\lib\fetch.js:113:18)
+    at async C:\Users\saish\SwiggyCampus\node_modules\@supabase\auth-js\dist\main\GoTrueClient.js:4098:24
+    at async C:\Users\saish\SwiggyCampus\node_modules\@supabase\auth-js\dist\main\lib\helpers.js:220:36 {
+  __isAuthError: true,
+  status: 400,
+  code: 'refresh_token_not_found'
+}
+AuthApiError: Invalid Refresh Token: Refresh Token Not Found
+    at handleError (C:\Users\saish\SwiggyCampus\node_modules\@supabase\auth-js\dist\main\lib\fetch.js:88:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async _handleRequest (C:\Users\saish\SwiggyCampus\node_modules\@supabase\auth-js\dist\main\lib\fetch.js:133:9)
+    at async _request (C:\Users\saish\SwiggyCampus\node_modules\@supabase\auth-js\dist\main\lib\fetch.js:113:18)
+    at async C:\Users\saish\SwiggyCampus\node_modules\@supabase\auth-js\dist\main\GoTrueClient.js:4098:24
+    at async C:\Users\saish\SwiggyCampus\node_modules\@supabase\auth-js\dist\main\lib\helpers.js:220:36 {
+  __isAuthError: true,
+  status: 400,
+  code: 'refresh_token_not_found'
+}

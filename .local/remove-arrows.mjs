@@ -1,0 +1,1 @@
+import fs from 'node:fs';const walk=d=>fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(d+'/'+e.name):[d+'/'+e.name]);for(const p of walk('src').filter(p=>p.endsWith('.svelte'))){let s=fs.readFileSync(p,'utf8');s=s.replace(/<ArrowUpRight\s+size=\{\d+\}\s*\/>/g,'').replaceAll(',ArrowUpRight','').replaceAll('ArrowUpRight,','');fs.writeFileSync(p,s);}
