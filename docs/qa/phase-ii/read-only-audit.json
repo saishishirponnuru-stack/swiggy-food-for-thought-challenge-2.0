@@ -1,0 +1,3195 @@
+{
+  "at": "2026-12-02T18:21:05.761Z",
+  "scope": "Read-only navigation, screenshots and axe; no cart, claim, create or commerce actions",
+  "browser": "Playwright Chromium headless",
+  "home": [
+    {
+      "httpStatus": 200,
+      "screenshot": "docs/qa/phase-ii/mobile/home-360.png",
+      "width": 360,
+      "documentWidth": 360,
+      "height": 9456,
+      "headings": [
+        "Less waiting.More break."
+      ],
+      "images": [
+        {
+          "src": "/food/photos/masala-dosa.webp",
+          "complete": true,
+          "naturalWidth": 960,
+          "renderedWidth": 148
+        },
+        {
+          "src": "/food/photos/masala-dosa-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 78
+        },
+        {
+          "src": "/food/photos/andhra-veg-meals-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 78
+        },
+        {
+          "src": "/food/photos/samosa-pair-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 78
+        },
+        {
+          "src": "/food/photos/ginger-chai-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 78
+        },
+        {
+          "src": "/food/photos/curd-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 78
+        },
+        {
+          "src": "/food/photos/gulab-jamun-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 78
+        },
+        {
+          "src": "/food/photos/masala-dosa.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        },
+        {
+          "src": "/food/photos/andhra-veg-meals-card.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        },
+        {
+          "src": "/food/photos/idli-sambar-card.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        },
+        {
+          "src": "/food/photos/veg-fried-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        },
+        {
+          "src": "/food/photos/samosa-pair-card.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        },
+        {
+          "src": "/food/photos/ginger-chai-card.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        },
+        {
+          "src": "/food/photos/onion-pesarattu-card.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        },
+        {
+          "src": "/food/photos/fresh-lime-soda-card.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        },
+        {
+          "src": "/food/photos/plain-dosa-card.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        },
+        {
+          "src": "/food/photos/ghee-dosa-card.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        },
+        {
+          "src": "/food/photos/rava-dosa-card.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        },
+        {
+          "src": "/food/photos/onion-uttapam-card.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        },
+        {
+          "src": "/food/photos/medu-vada-card.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        },
+        {
+          "src": "/food/photos/upma-card.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        },
+        {
+          "src": "/food/photos/ven-pongal-card.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        },
+        {
+          "src": "/food/photos/poori-curry-card.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        },
+        {
+          "src": "/food/photos/chapati-curry-card.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        },
+        {
+          "src": "/food/photos/curd-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        },
+        {
+          "src": "/food/photos/lemon-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        },
+        {
+          "src": "/food/photos/tomato-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        },
+        {
+          "src": "/food/photos/sambar-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        },
+        {
+          "src": "/food/photos/veg-pulao-card.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        },
+        {
+          "src": "/food/photos/veg-biryani-card.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        },
+        {
+          "src": "/food/photos/egg-fried-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        },
+        {
+          "src": "/food/photos/chicken-fried-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        },
+        {
+          "src": "/food/photos/veg-noodles-card.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        },
+        {
+          "src": "/food/photos/egg-noodles-card.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        },
+        {
+          "src": "/food/photos/aloo-bonda-card.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        },
+        {
+          "src": "/food/photos/mirchi-bajji-card.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        },
+        {
+          "src": "/food/photos/punugulu-card.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        },
+        {
+          "src": "/food/photos/veg-cutlet-card.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        },
+        {
+          "src": "/food/photos/bread-omelette-card.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        },
+        {
+          "src": "/food/photos/egg-puff-card.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        },
+        {
+          "src": "/food/photos/veg-puff-card.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        },
+        {
+          "src": "/food/photos/grilled-veg-sandwich-card.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        },
+        {
+          "src": "/food/photos/paneer-roll-card.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        },
+        {
+          "src": "/food/photos/chicken-roll-card.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        },
+        {
+          "src": "/food/photos/filter-coffee-card.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        },
+        {
+          "src": "/food/photos/buttermilk-card.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        },
+        {
+          "src": "/food/photos/mango-lassi-card.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        },
+        {
+          "src": "/food/photos/rose-milk-card.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        },
+        {
+          "src": "/food/photos/cold-coffee-card.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        },
+        {
+          "src": "/food/photos/orange-juice-card.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        },
+        {
+          "src": "/food/photos/watermelon-juice-card.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        },
+        {
+          "src": "/food/photos/gulab-jamun-card.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        },
+        {
+          "src": "/food/photos/rava-kesari-card.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        },
+        {
+          "src": "/food/photos/fruit-bowl-card.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        },
+        {
+          "src": "/food/photos/chocolate-milkshake-card.webp",
+          "complete": true,
+          "naturalWidth": 165,
+          "renderedWidth": 157
+        }
+      ],
+      "overflowElements": [
+        {
+          "tag": "SPAN",
+          "class": "",
+          "left": 166,
+          "right": 364
+        },
+        {
+          "tag": "A",
+          "class": "feature-budget",
+          "left": 208,
+          "right": 388
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "left": 224,
+          "right": 372
+        },
+        {
+          "tag": "B",
+          "class": "",
+          "left": 355,
+          "right": 370
+        },
+        {
+          "tag": "A",
+          "class": "feature-drops",
+          "left": 400,
+          "right": 580
+        },
+        {
+          "tag": "svg",
+          "class": {},
+          "left": 416,
+          "right": 444
+        },
+        {
+          "tag": "path",
+          "class": {},
+          "left": 418,
+          "right": 442
+        },
+        {
+          "tag": "path",
+          "class": {},
+          "left": 437,
+          "right": 442
+        },
+        {
+          "tag": "circle",
+          "class": {},
+          "left": 418,
+          "right": 423
+        },
+        {
+          "tag": "STRONG",
+          "class": "",
+          "left": 416,
+          "right": 529
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "left": 416,
+          "right": 564
+        },
+        {
+          "tag": "B",
+          "class": "",
+          "left": 547,
+          "right": 562
+        }
+      ]
+    },
+    {
+      "httpStatus": 200,
+      "screenshot": "docs/qa/phase-ii/mobile/home-390.png",
+      "width": 390,
+      "documentWidth": 390,
+      "height": 9700,
+      "headings": [
+        "Less waiting.More break."
+      ],
+      "images": [
+        {
+          "src": "/food/photos/masala-dosa.webp",
+          "complete": true,
+          "naturalWidth": 960,
+          "renderedWidth": 161
+        },
+        {
+          "src": "/food/photos/masala-dosa-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 78
+        },
+        {
+          "src": "/food/photos/andhra-veg-meals-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 78
+        },
+        {
+          "src": "/food/photos/samosa-pair-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 78
+        },
+        {
+          "src": "/food/photos/ginger-chai-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 78
+        },
+        {
+          "src": "/food/photos/curd-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 78
+        },
+        {
+          "src": "/food/photos/gulab-jamun-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 78
+        },
+        {
+          "src": "/food/photos/masala-dosa.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        },
+        {
+          "src": "/food/photos/andhra-veg-meals-card.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        },
+        {
+          "src": "/food/photos/idli-sambar-card.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        },
+        {
+          "src": "/food/photos/veg-fried-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        },
+        {
+          "src": "/food/photos/samosa-pair-card.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        },
+        {
+          "src": "/food/photos/ginger-chai-card.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        },
+        {
+          "src": "/food/photos/onion-pesarattu-card.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        },
+        {
+          "src": "/food/photos/fresh-lime-soda-card.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        },
+        {
+          "src": "/food/photos/plain-dosa-card.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        },
+        {
+          "src": "/food/photos/ghee-dosa-card.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        },
+        {
+          "src": "/food/photos/rava-dosa-card.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        },
+        {
+          "src": "/food/photos/onion-uttapam-card.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        },
+        {
+          "src": "/food/photos/medu-vada-card.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        },
+        {
+          "src": "/food/photos/upma-card.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        },
+        {
+          "src": "/food/photos/ven-pongal-card.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        },
+        {
+          "src": "/food/photos/poori-curry-card.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        },
+        {
+          "src": "/food/photos/chapati-curry-card.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        },
+        {
+          "src": "/food/photos/curd-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        },
+        {
+          "src": "/food/photos/lemon-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        },
+        {
+          "src": "/food/photos/tomato-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        },
+        {
+          "src": "/food/photos/sambar-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        },
+        {
+          "src": "/food/photos/veg-pulao-card.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        },
+        {
+          "src": "/food/photos/veg-biryani-card.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        },
+        {
+          "src": "/food/photos/egg-fried-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        },
+        {
+          "src": "/food/photos/chicken-fried-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        },
+        {
+          "src": "/food/photos/veg-noodles-card.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        },
+        {
+          "src": "/food/photos/egg-noodles-card.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        },
+        {
+          "src": "/food/photos/aloo-bonda-card.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        },
+        {
+          "src": "/food/photos/mirchi-bajji-card.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        },
+        {
+          "src": "/food/photos/punugulu-card.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        },
+        {
+          "src": "/food/photos/veg-cutlet-card.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        },
+        {
+          "src": "/food/photos/bread-omelette-card.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        },
+        {
+          "src": "/food/photos/egg-puff-card.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        },
+        {
+          "src": "/food/photos/veg-puff-card.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        },
+        {
+          "src": "/food/photos/grilled-veg-sandwich-card.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        },
+        {
+          "src": "/food/photos/paneer-roll-card.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        },
+        {
+          "src": "/food/photos/chicken-roll-card.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        },
+        {
+          "src": "/food/photos/filter-coffee-card.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        },
+        {
+          "src": "/food/photos/buttermilk-card.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        },
+        {
+          "src": "/food/photos/mango-lassi-card.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        },
+        {
+          "src": "/food/photos/rose-milk-card.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        },
+        {
+          "src": "/food/photos/cold-coffee-card.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        },
+        {
+          "src": "/food/photos/orange-juice-card.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        },
+        {
+          "src": "/food/photos/watermelon-juice-card.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        },
+        {
+          "src": "/food/photos/gulab-jamun-card.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        },
+        {
+          "src": "/food/photos/rava-kesari-card.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        },
+        {
+          "src": "/food/photos/fruit-bowl-card.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        },
+        {
+          "src": "/food/photos/chocolate-milkshake-card.webp",
+          "complete": true,
+          "naturalWidth": 179,
+          "renderedWidth": 172
+        }
+      ],
+      "overflowElements": [
+        {
+          "tag": "A",
+          "class": "feature-drops",
+          "left": 400,
+          "right": 580
+        },
+        {
+          "tag": "svg",
+          "class": {},
+          "left": 416,
+          "right": 444
+        },
+        {
+          "tag": "path",
+          "class": {},
+          "left": 418,
+          "right": 442
+        },
+        {
+          "tag": "path",
+          "class": {},
+          "left": 437,
+          "right": 442
+        },
+        {
+          "tag": "circle",
+          "class": {},
+          "left": 418,
+          "right": 423
+        },
+        {
+          "tag": "STRONG",
+          "class": "",
+          "left": 416,
+          "right": 529
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "left": 416,
+          "right": 564
+        },
+        {
+          "tag": "B",
+          "class": "",
+          "left": 547,
+          "right": 562
+        },
+        {
+          "tag": "A",
+          "class": "feature-together",
+          "left": 592,
+          "right": 772
+        },
+        {
+          "tag": "svg",
+          "class": {},
+          "left": 608,
+          "right": 636
+        },
+        {
+          "tag": "path",
+          "class": {},
+          "left": 610,
+          "right": 627
+        },
+        {
+          "tag": "path",
+          "class": {},
+          "left": 627,
+          "right": 630
+        }
+      ],
+      "axe": [
+        {
+          "id": "link-name",
+          "impact": "serious",
+          "description": "Ensure links have discernible text",
+          "nodes": [
+            {
+              "target": [
+                ".account"
+              ],
+              "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "httpStatus": 200,
+      "screenshot": "docs/qa/phase-ii/mobile/home-430.png",
+      "width": 430,
+      "documentWidth": 430,
+      "height": 10020,
+      "headings": [
+        "Less waiting.More break."
+      ],
+      "images": [
+        {
+          "src": "/food/photos/masala-dosa.webp",
+          "complete": true,
+          "naturalWidth": 960,
+          "renderedWidth": 179
+        },
+        {
+          "src": "/food/photos/masala-dosa-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 78
+        },
+        {
+          "src": "/food/photos/andhra-veg-meals-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 78
+        },
+        {
+          "src": "/food/photos/samosa-pair-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 78
+        },
+        {
+          "src": "/food/photos/ginger-chai-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 78
+        },
+        {
+          "src": "/food/photos/curd-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 78
+        },
+        {
+          "src": "/food/photos/gulab-jamun-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 78
+        },
+        {
+          "src": "/food/photos/masala-dosa.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        },
+        {
+          "src": "/food/photos/andhra-veg-meals-card.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        },
+        {
+          "src": "/food/photos/idli-sambar-card.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        },
+        {
+          "src": "/food/photos/veg-fried-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        },
+        {
+          "src": "/food/photos/samosa-pair-card.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        },
+        {
+          "src": "/food/photos/ginger-chai-card.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        },
+        {
+          "src": "/food/photos/onion-pesarattu-card.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        },
+        {
+          "src": "/food/photos/fresh-lime-soda-card.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        },
+        {
+          "src": "/food/photos/plain-dosa-card.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        },
+        {
+          "src": "/food/photos/ghee-dosa-card.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        },
+        {
+          "src": "/food/photos/rava-dosa-card.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        },
+        {
+          "src": "/food/photos/onion-uttapam-card.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        },
+        {
+          "src": "/food/photos/medu-vada-card.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        },
+        {
+          "src": "/food/photos/upma-card.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        },
+        {
+          "src": "/food/photos/ven-pongal-card.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        },
+        {
+          "src": "/food/photos/poori-curry-card.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        },
+        {
+          "src": "/food/photos/chapati-curry-card.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        },
+        {
+          "src": "/food/photos/curd-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        },
+        {
+          "src": "/food/photos/lemon-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        },
+        {
+          "src": "/food/photos/tomato-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        },
+        {
+          "src": "/food/photos/sambar-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        },
+        {
+          "src": "/food/photos/veg-pulao-card.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        },
+        {
+          "src": "/food/photos/veg-biryani-card.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        },
+        {
+          "src": "/food/photos/egg-fried-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        },
+        {
+          "src": "/food/photos/chicken-fried-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        },
+        {
+          "src": "/food/photos/veg-noodles-card.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        },
+        {
+          "src": "/food/photos/egg-noodles-card.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        },
+        {
+          "src": "/food/photos/aloo-bonda-card.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        },
+        {
+          "src": "/food/photos/mirchi-bajji-card.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        },
+        {
+          "src": "/food/photos/punugulu-card.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        },
+        {
+          "src": "/food/photos/veg-cutlet-card.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        },
+        {
+          "src": "/food/photos/bread-omelette-card.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        },
+        {
+          "src": "/food/photos/egg-puff-card.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        },
+        {
+          "src": "/food/photos/veg-puff-card.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        },
+        {
+          "src": "/food/photos/grilled-veg-sandwich-card.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        },
+        {
+          "src": "/food/photos/paneer-roll-card.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        },
+        {
+          "src": "/food/photos/chicken-roll-card.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        },
+        {
+          "src": "/food/photos/filter-coffee-card.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        },
+        {
+          "src": "/food/photos/buttermilk-card.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        },
+        {
+          "src": "/food/photos/mango-lassi-card.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        },
+        {
+          "src": "/food/photos/rose-milk-card.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        },
+        {
+          "src": "/food/photos/cold-coffee-card.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        },
+        {
+          "src": "/food/photos/orange-juice-card.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        },
+        {
+          "src": "/food/photos/watermelon-juice-card.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        },
+        {
+          "src": "/food/photos/gulab-jamun-card.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        },
+        {
+          "src": "/food/photos/rava-kesari-card.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        },
+        {
+          "src": "/food/photos/fruit-bowl-card.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        },
+        {
+          "src": "/food/photos/chocolate-milkshake-card.webp",
+          "complete": true,
+          "naturalWidth": 197,
+          "renderedWidth": 192
+        }
+      ],
+      "overflowElements": [
+        {
+          "tag": "A",
+          "class": "feature-drops",
+          "left": 400,
+          "right": 580
+        },
+        {
+          "tag": "svg",
+          "class": {},
+          "left": 416,
+          "right": 444
+        },
+        {
+          "tag": "path",
+          "class": {},
+          "left": 418,
+          "right": 442
+        },
+        {
+          "tag": "path",
+          "class": {},
+          "left": 437,
+          "right": 442
+        },
+        {
+          "tag": "STRONG",
+          "class": "",
+          "left": 416,
+          "right": 529
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "left": 416,
+          "right": 564
+        },
+        {
+          "tag": "B",
+          "class": "",
+          "left": 547,
+          "right": 562
+        },
+        {
+          "tag": "A",
+          "class": "feature-together",
+          "left": 592,
+          "right": 772
+        },
+        {
+          "tag": "svg",
+          "class": {},
+          "left": 608,
+          "right": 636
+        },
+        {
+          "tag": "path",
+          "class": {},
+          "left": 610,
+          "right": 627
+        },
+        {
+          "tag": "path",
+          "class": {},
+          "left": 627,
+          "right": 630
+        },
+        {
+          "tag": "path",
+          "class": {},
+          "left": 630,
+          "right": 634
+        }
+      ]
+    },
+    {
+      "httpStatus": 200,
+      "screenshot": "docs/qa/phase-ii/student/home-768.png",
+      "width": 768,
+      "documentWidth": 768,
+      "height": 12835,
+      "headings": [
+        "Less waiting.More break."
+      ],
+      "images": [
+        {
+          "src": "/food/photos/masala-dosa.webp",
+          "complete": true,
+          "naturalWidth": 960,
+          "renderedWidth": 364
+        },
+        {
+          "src": "/food/photos/masala-dosa-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 78
+        },
+        {
+          "src": "/food/photos/andhra-veg-meals-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 78
+        },
+        {
+          "src": "/food/photos/samosa-pair-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 78
+        },
+        {
+          "src": "/food/photos/ginger-chai-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 78
+        },
+        {
+          "src": "/food/photos/curd-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 78
+        },
+        {
+          "src": "/food/photos/gulab-jamun-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 78
+        },
+        {
+          "src": "/food/photos/masala-dosa.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        },
+        {
+          "src": "/food/photos/andhra-veg-meals-card.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        },
+        {
+          "src": "/food/photos/idli-sambar-card.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        },
+        {
+          "src": "/food/photos/veg-fried-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        },
+        {
+          "src": "/food/photos/samosa-pair-card.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        },
+        {
+          "src": "/food/photos/ginger-chai-card.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        },
+        {
+          "src": "/food/photos/onion-pesarattu-card.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        },
+        {
+          "src": "/food/photos/fresh-lime-soda-card.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        },
+        {
+          "src": "/food/photos/plain-dosa-card.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        },
+        {
+          "src": "/food/photos/ghee-dosa-card.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        },
+        {
+          "src": "/food/photos/rava-dosa-card.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        },
+        {
+          "src": "/food/photos/onion-uttapam-card.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        },
+        {
+          "src": "/food/photos/medu-vada-card.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        },
+        {
+          "src": "/food/photos/upma-card.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        },
+        {
+          "src": "/food/photos/ven-pongal-card.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        },
+        {
+          "src": "/food/photos/poori-curry-card.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        },
+        {
+          "src": "/food/photos/chapati-curry-card.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        },
+        {
+          "src": "/food/photos/curd-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        },
+        {
+          "src": "/food/photos/lemon-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        },
+        {
+          "src": "/food/photos/tomato-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        },
+        {
+          "src": "/food/photos/sambar-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        },
+        {
+          "src": "/food/photos/veg-pulao-card.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        },
+        {
+          "src": "/food/photos/veg-biryani-card.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        },
+        {
+          "src": "/food/photos/egg-fried-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        },
+        {
+          "src": "/food/photos/chicken-fried-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        },
+        {
+          "src": "/food/photos/veg-noodles-card.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        },
+        {
+          "src": "/food/photos/egg-noodles-card.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        },
+        {
+          "src": "/food/photos/aloo-bonda-card.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        },
+        {
+          "src": "/food/photos/mirchi-bajji-card.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        },
+        {
+          "src": "/food/photos/punugulu-card.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        },
+        {
+          "src": "/food/photos/veg-cutlet-card.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        },
+        {
+          "src": "/food/photos/bread-omelette-card.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        },
+        {
+          "src": "/food/photos/egg-puff-card.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        },
+        {
+          "src": "/food/photos/veg-puff-card.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        },
+        {
+          "src": "/food/photos/grilled-veg-sandwich-card.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        },
+        {
+          "src": "/food/photos/paneer-roll-card.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        },
+        {
+          "src": "/food/photos/chicken-roll-card.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        },
+        {
+          "src": "/food/photos/filter-coffee-card.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        },
+        {
+          "src": "/food/photos/buttermilk-card.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        },
+        {
+          "src": "/food/photos/mango-lassi-card.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        },
+        {
+          "src": "/food/photos/rose-milk-card.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        },
+        {
+          "src": "/food/photos/cold-coffee-card.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        },
+        {
+          "src": "/food/photos/orange-juice-card.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        },
+        {
+          "src": "/food/photos/watermelon-juice-card.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        },
+        {
+          "src": "/food/photos/gulab-jamun-card.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        },
+        {
+          "src": "/food/photos/rava-kesari-card.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        },
+        {
+          "src": "/food/photos/fruit-bowl-card.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        },
+        {
+          "src": "/food/photos/chocolate-milkshake-card.webp",
+          "complete": true,
+          "naturalWidth": 230,
+          "renderedWidth": 355
+        }
+      ],
+      "overflowElements": [
+        {
+          "tag": "A",
+          "class": "feature-together",
+          "left": 656,
+          "right": 856
+        },
+        {
+          "tag": "STRONG",
+          "class": "",
+          "left": 674,
+          "right": 812
+        },
+        {
+          "tag": "SPAN",
+          "class": "",
+          "left": 674,
+          "right": 818
+        },
+        {
+          "tag": "B",
+          "class": "",
+          "left": 823,
+          "right": 838
+        }
+      ]
+    },
+    {
+      "httpStatus": 200,
+      "screenshot": "docs/qa/phase-ii/student/home-1024.png",
+      "width": 1024,
+      "documentWidth": 1024,
+      "height": 8755,
+      "headings": [
+        "Less waiting.More break."
+      ],
+      "images": [
+        {
+          "src": "/food/photos/masala-dosa.webp",
+          "complete": true,
+          "naturalWidth": 960,
+          "renderedWidth": 480
+        },
+        {
+          "src": "/food/photos/masala-dosa-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 86
+        },
+        {
+          "src": "/food/photos/andhra-veg-meals-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 86
+        },
+        {
+          "src": "/food/photos/samosa-pair-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 86
+        },
+        {
+          "src": "/food/photos/ginger-chai-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 86
+        },
+        {
+          "src": "/food/photos/curd-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 86
+        },
+        {
+          "src": "/food/photos/gulab-jamun-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 86
+        },
+        {
+          "src": "/food/photos/masala-dosa.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        },
+        {
+          "src": "/food/photos/andhra-veg-meals-card.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        },
+        {
+          "src": "/food/photos/idli-sambar-card.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        },
+        {
+          "src": "/food/photos/veg-fried-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        },
+        {
+          "src": "/food/photos/samosa-pair-card.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        },
+        {
+          "src": "/food/photos/ginger-chai-card.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        },
+        {
+          "src": "/food/photos/onion-pesarattu-card.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        },
+        {
+          "src": "/food/photos/fresh-lime-soda-card.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        },
+        {
+          "src": "/food/photos/plain-dosa-card.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        },
+        {
+          "src": "/food/photos/ghee-dosa-card.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        },
+        {
+          "src": "/food/photos/rava-dosa-card.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        },
+        {
+          "src": "/food/photos/onion-uttapam-card.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        },
+        {
+          "src": "/food/photos/medu-vada-card.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        },
+        {
+          "src": "/food/photos/upma-card.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        },
+        {
+          "src": "/food/photos/ven-pongal-card.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        },
+        {
+          "src": "/food/photos/poori-curry-card.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        },
+        {
+          "src": "/food/photos/chapati-curry-card.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        },
+        {
+          "src": "/food/photos/curd-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        },
+        {
+          "src": "/food/photos/lemon-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        },
+        {
+          "src": "/food/photos/tomato-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        },
+        {
+          "src": "/food/photos/sambar-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        },
+        {
+          "src": "/food/photos/veg-pulao-card.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        },
+        {
+          "src": "/food/photos/veg-biryani-card.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        },
+        {
+          "src": "/food/photos/egg-fried-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        },
+        {
+          "src": "/food/photos/chicken-fried-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        },
+        {
+          "src": "/food/photos/veg-noodles-card.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        },
+        {
+          "src": "/food/photos/egg-noodles-card.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        },
+        {
+          "src": "/food/photos/aloo-bonda-card.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        },
+        {
+          "src": "/food/photos/mirchi-bajji-card.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        },
+        {
+          "src": "/food/photos/punugulu-card.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        },
+        {
+          "src": "/food/photos/veg-cutlet-card.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        },
+        {
+          "src": "/food/photos/bread-omelette-card.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        },
+        {
+          "src": "/food/photos/egg-puff-card.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        },
+        {
+          "src": "/food/photos/veg-puff-card.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        },
+        {
+          "src": "/food/photos/grilled-veg-sandwich-card.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        },
+        {
+          "src": "/food/photos/paneer-roll-card.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        },
+        {
+          "src": "/food/photos/chicken-roll-card.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        },
+        {
+          "src": "/food/photos/filter-coffee-card.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        },
+        {
+          "src": "/food/photos/buttermilk-card.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        },
+        {
+          "src": "/food/photos/mango-lassi-card.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        },
+        {
+          "src": "/food/photos/rose-milk-card.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        },
+        {
+          "src": "/food/photos/cold-coffee-card.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        },
+        {
+          "src": "/food/photos/orange-juice-card.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        },
+        {
+          "src": "/food/photos/watermelon-juice-card.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        },
+        {
+          "src": "/food/photos/gulab-jamun-card.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        },
+        {
+          "src": "/food/photos/rava-kesari-card.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        },
+        {
+          "src": "/food/photos/fruit-bowl-card.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        },
+        {
+          "src": "/food/photos/chocolate-milkshake-card.webp",
+          "complete": true,
+          "naturalWidth": 307,
+          "renderedWidth": 305
+        }
+      ],
+      "overflowElements": []
+    },
+    {
+      "httpStatus": 200,
+      "screenshot": "docs/qa/phase-ii/student/home-1280.png",
+      "width": 1280,
+      "documentWidth": 1280,
+      "height": 7058,
+      "headings": [
+        "Less waiting.More break."
+      ],
+      "images": [
+        {
+          "src": "/food/photos/masala-dosa.webp",
+          "complete": true,
+          "naturalWidth": 960,
+          "renderedWidth": 608
+        },
+        {
+          "src": "/food/photos/masala-dosa-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 86
+        },
+        {
+          "src": "/food/photos/andhra-veg-meals-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 96
+        },
+        {
+          "src": "/food/photos/samosa-pair-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 91
+        },
+        {
+          "src": "/food/photos/ginger-chai-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 86
+        },
+        {
+          "src": "/food/photos/curd-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 96
+        },
+        {
+          "src": "/food/photos/gulab-jamun-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 90
+        },
+        {
+          "src": "/food/photos/masala-dosa.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        },
+        {
+          "src": "/food/photos/andhra-veg-meals-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        },
+        {
+          "src": "/food/photos/idli-sambar-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        },
+        {
+          "src": "/food/photos/veg-fried-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        },
+        {
+          "src": "/food/photos/samosa-pair-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        },
+        {
+          "src": "/food/photos/ginger-chai-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        },
+        {
+          "src": "/food/photos/onion-pesarattu-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        },
+        {
+          "src": "/food/photos/fresh-lime-soda-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        },
+        {
+          "src": "/food/photos/plain-dosa-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        },
+        {
+          "src": "/food/photos/ghee-dosa-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        },
+        {
+          "src": "/food/photos/rava-dosa-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        },
+        {
+          "src": "/food/photos/onion-uttapam-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        },
+        {
+          "src": "/food/photos/medu-vada-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        },
+        {
+          "src": "/food/photos/upma-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        },
+        {
+          "src": "/food/photos/ven-pongal-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        },
+        {
+          "src": "/food/photos/poori-curry-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        },
+        {
+          "src": "/food/photos/chapati-curry-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        },
+        {
+          "src": "/food/photos/curd-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        },
+        {
+          "src": "/food/photos/lemon-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        },
+        {
+          "src": "/food/photos/tomato-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        },
+        {
+          "src": "/food/photos/sambar-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        },
+        {
+          "src": "/food/photos/veg-pulao-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        },
+        {
+          "src": "/food/photos/veg-biryani-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        },
+        {
+          "src": "/food/photos/egg-fried-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        },
+        {
+          "src": "/food/photos/chicken-fried-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        },
+        {
+          "src": "/food/photos/veg-noodles-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        },
+        {
+          "src": "/food/photos/egg-noodles-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        },
+        {
+          "src": "/food/photos/aloo-bonda-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        },
+        {
+          "src": "/food/photos/mirchi-bajji-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        },
+        {
+          "src": "/food/photos/punugulu-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        },
+        {
+          "src": "/food/photos/veg-cutlet-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        },
+        {
+          "src": "/food/photos/bread-omelette-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        },
+        {
+          "src": "/food/photos/egg-puff-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        },
+        {
+          "src": "/food/photos/veg-puff-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        },
+        {
+          "src": "/food/photos/grilled-veg-sandwich-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        },
+        {
+          "src": "/food/photos/paneer-roll-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        },
+        {
+          "src": "/food/photos/chicken-roll-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        },
+        {
+          "src": "/food/photos/filter-coffee-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        },
+        {
+          "src": "/food/photos/buttermilk-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        },
+        {
+          "src": "/food/photos/mango-lassi-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        },
+        {
+          "src": "/food/photos/rose-milk-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        },
+        {
+          "src": "/food/photos/cold-coffee-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        },
+        {
+          "src": "/food/photos/orange-juice-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        },
+        {
+          "src": "/food/photos/watermelon-juice-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        },
+        {
+          "src": "/food/photos/gulab-jamun-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        },
+        {
+          "src": "/food/photos/rava-kesari-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        },
+        {
+          "src": "/food/photos/fruit-bowl-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        },
+        {
+          "src": "/food/photos/chocolate-milkshake-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 288
+        }
+      ],
+      "overflowElements": []
+    },
+    {
+      "httpStatus": 200,
+      "screenshot": "docs/qa/phase-ii/student/home-1440.png",
+      "width": 1440,
+      "documentWidth": 1440,
+      "height": 7236,
+      "headings": [
+        "Less waiting.More break."
+      ],
+      "images": [
+        {
+          "src": "/food/photos/masala-dosa.webp",
+          "complete": true,
+          "naturalWidth": 960,
+          "renderedWidth": 640
+        },
+        {
+          "src": "/food/photos/masala-dosa-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 86
+        },
+        {
+          "src": "/food/photos/andhra-veg-meals-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 96
+        },
+        {
+          "src": "/food/photos/samosa-pair-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 96
+        },
+        {
+          "src": "/food/photos/ginger-chai-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 86
+        },
+        {
+          "src": "/food/photos/curd-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 96
+        },
+        {
+          "src": "/food/photos/gulab-jamun-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 96
+        },
+        {
+          "src": "/food/photos/masala-dosa.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        },
+        {
+          "src": "/food/photos/andhra-veg-meals-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        },
+        {
+          "src": "/food/photos/idli-sambar-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        },
+        {
+          "src": "/food/photos/veg-fried-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        },
+        {
+          "src": "/food/photos/samosa-pair-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        },
+        {
+          "src": "/food/photos/ginger-chai-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        },
+        {
+          "src": "/food/photos/onion-pesarattu-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        },
+        {
+          "src": "/food/photos/fresh-lime-soda-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        },
+        {
+          "src": "/food/photos/plain-dosa-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        },
+        {
+          "src": "/food/photos/ghee-dosa-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        },
+        {
+          "src": "/food/photos/rava-dosa-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        },
+        {
+          "src": "/food/photos/onion-uttapam-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        },
+        {
+          "src": "/food/photos/medu-vada-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        },
+        {
+          "src": "/food/photos/upma-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        },
+        {
+          "src": "/food/photos/ven-pongal-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        },
+        {
+          "src": "/food/photos/poori-curry-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        },
+        {
+          "src": "/food/photos/chapati-curry-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        },
+        {
+          "src": "/food/photos/curd-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        },
+        {
+          "src": "/food/photos/lemon-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        },
+        {
+          "src": "/food/photos/tomato-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        },
+        {
+          "src": "/food/photos/sambar-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        },
+        {
+          "src": "/food/photos/veg-pulao-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        },
+        {
+          "src": "/food/photos/veg-biryani-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        },
+        {
+          "src": "/food/photos/egg-fried-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        },
+        {
+          "src": "/food/photos/chicken-fried-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        },
+        {
+          "src": "/food/photos/veg-noodles-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        },
+        {
+          "src": "/food/photos/egg-noodles-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        },
+        {
+          "src": "/food/photos/aloo-bonda-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        },
+        {
+          "src": "/food/photos/mirchi-bajji-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        },
+        {
+          "src": "/food/photos/punugulu-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        },
+        {
+          "src": "/food/photos/veg-cutlet-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        },
+        {
+          "src": "/food/photos/bread-omelette-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        },
+        {
+          "src": "/food/photos/egg-puff-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        },
+        {
+          "src": "/food/photos/veg-puff-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        },
+        {
+          "src": "/food/photos/grilled-veg-sandwich-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        },
+        {
+          "src": "/food/photos/paneer-roll-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        },
+        {
+          "src": "/food/photos/chicken-roll-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        },
+        {
+          "src": "/food/photos/filter-coffee-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        },
+        {
+          "src": "/food/photos/buttermilk-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        },
+        {
+          "src": "/food/photos/mango-lassi-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        },
+        {
+          "src": "/food/photos/rose-milk-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        },
+        {
+          "src": "/food/photos/cold-coffee-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        },
+        {
+          "src": "/food/photos/orange-juice-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        },
+        {
+          "src": "/food/photos/watermelon-juice-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        },
+        {
+          "src": "/food/photos/gulab-jamun-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        },
+        {
+          "src": "/food/photos/rava-kesari-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        },
+        {
+          "src": "/food/photos/fruit-bowl-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        },
+        {
+          "src": "/food/photos/chocolate-milkshake-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 304
+        }
+      ],
+      "overflowElements": [],
+      "axe": []
+    },
+    {
+      "httpStatus": 200,
+      "screenshot": "docs/qa/phase-ii/student/home-1920.png",
+      "width": 1920,
+      "documentWidth": 1920,
+      "height": 6252,
+      "headings": [
+        "Less waiting.More break."
+      ],
+      "images": [
+        {
+          "src": "/food/photos/masala-dosa.webp",
+          "complete": true,
+          "naturalWidth": 960,
+          "renderedWidth": 720
+        },
+        {
+          "src": "/food/photos/masala-dosa-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 96
+        },
+        {
+          "src": "/food/photos/andhra-veg-meals-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 96
+        },
+        {
+          "src": "/food/photos/samosa-pair-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 96
+        },
+        {
+          "src": "/food/photos/ginger-chai-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 96
+        },
+        {
+          "src": "/food/photos/curd-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 96
+        },
+        {
+          "src": "/food/photos/gulab-jamun-card.webp",
+          "complete": true,
+          "naturalWidth": 480,
+          "renderedWidth": 96
+        },
+        {
+          "src": "/food/photos/masala-dosa.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        },
+        {
+          "src": "/food/photos/andhra-veg-meals-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        },
+        {
+          "src": "/food/photos/idli-sambar-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        },
+        {
+          "src": "/food/photos/veg-fried-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        },
+        {
+          "src": "/food/photos/samosa-pair-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        },
+        {
+          "src": "/food/photos/ginger-chai-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        },
+        {
+          "src": "/food/photos/onion-pesarattu-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        },
+        {
+          "src": "/food/photos/fresh-lime-soda-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        },
+        {
+          "src": "/food/photos/plain-dosa-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        },
+        {
+          "src": "/food/photos/ghee-dosa-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        },
+        {
+          "src": "/food/photos/rava-dosa-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        },
+        {
+          "src": "/food/photos/onion-uttapam-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        },
+        {
+          "src": "/food/photos/medu-vada-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        },
+        {
+          "src": "/food/photos/upma-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        },
+        {
+          "src": "/food/photos/ven-pongal-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        },
+        {
+          "src": "/food/photos/poori-curry-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        },
+        {
+          "src": "/food/photos/chapati-curry-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        },
+        {
+          "src": "/food/photos/curd-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        },
+        {
+          "src": "/food/photos/lemon-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        },
+        {
+          "src": "/food/photos/tomato-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        },
+        {
+          "src": "/food/photos/sambar-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        },
+        {
+          "src": "/food/photos/veg-pulao-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        },
+        {
+          "src": "/food/photos/veg-biryani-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        },
+        {
+          "src": "/food/photos/egg-fried-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        },
+        {
+          "src": "/food/photos/chicken-fried-rice-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        },
+        {
+          "src": "/food/photos/veg-noodles-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        },
+        {
+          "src": "/food/photos/egg-noodles-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        },
+        {
+          "src": "/food/photos/aloo-bonda-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        },
+        {
+          "src": "/food/photos/mirchi-bajji-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        },
+        {
+          "src": "/food/photos/punugulu-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        },
+        {
+          "src": "/food/photos/veg-cutlet-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        },
+        {
+          "src": "/food/photos/bread-omelette-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        },
+        {
+          "src": "/food/photos/egg-puff-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        },
+        {
+          "src": "/food/photos/veg-puff-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        },
+        {
+          "src": "/food/photos/grilled-veg-sandwich-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        },
+        {
+          "src": "/food/photos/paneer-roll-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        },
+        {
+          "src": "/food/photos/chicken-roll-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        },
+        {
+          "src": "/food/photos/filter-coffee-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        },
+        {
+          "src": "/food/photos/buttermilk-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        },
+        {
+          "src": "/food/photos/mango-lassi-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        },
+        {
+          "src": "/food/photos/rose-milk-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        },
+        {
+          "src": "/food/photos/cold-coffee-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        },
+        {
+          "src": "/food/photos/orange-juice-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        },
+        {
+          "src": "/food/photos/watermelon-juice-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        },
+        {
+          "src": "/food/photos/gulab-jamun-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        },
+        {
+          "src": "/food/photos/rava-kesari-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        },
+        {
+          "src": "/food/photos/fruit-bowl-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        },
+        {
+          "src": "/food/photos/chocolate-milkshake-card.webp",
+          "complete": true,
+          "naturalWidth": 280,
+          "renderedWidth": 270
+        }
+      ],
+      "overflowElements": []
+    }
+  ],
+  "routes": [
+    {
+      "name": "quickpick",
+      "path": "/food/quickpick?minutes=60&budget=1000",
+      "httpStatus": 200,
+      "screenshot": "docs/qa/phase-ii/student/quickpick-readonly.png",
+      "width": 1440,
+      "documentWidth": 1440,
+      "h1": "Food that fits your break.",
+      "alert": [],
+      "budget": "1000",
+      "bodyExcerpt": "\n\nTell us your time and budget. We’ll check stock, preparation and collection together.\n\n◷\nTime available\n10 minutes\n15 minutes\n20 minutes\n30 minutes\n45 minutes\n60 minutes\nBudget · ₹\nVegetarian only\nFind my food\nUnder ₹30\nUnder ₹50\nUnder ₹80\nUnder ₹100\nCampus time 9:20 am\n20 options for this break\nAvailability is checked again at checkout\n●\nGinger chai\n\nA warm cup with ginger and cardamom\n\nCollect 9:30 am\n\n₹15\nCampus pickup\nADD\n+\n●\nButtermilk\n\nButtermilk, made for a refreshing campus break.\n\nCollect 9:30 am\n\n₹15\nCampus pickup\nADD\n+\n●\nFilter coffee\n\nFilter coffee, made for a refreshing campus break.\n\nCollect 9:30 am\n\n₹20\nCampus pickup\nADD\n+\nOptions available\n●\nFresh lime soda\n\nLime, soda and a little campus refreshment\n\nCollect 9:30 am\n\n₹25\nCampus pickup\nADD\n+\n●\nGulab jamun\n\nA freshly prepared portion of gulab jamun.\n\nCollect 9:30 am\n\n₹25\nCampus pickup\nADD\n+\n●\nRava kesari\n\nA freshly prepared portion of rava kesari.\n\nCollect 9:30 am\n\n₹25\nCampus pickup\nADD\n+\n●\nRose milk\n\nRose milk, made for a refreshing campus break.\n\nCollect 9:30 am\n\n₹30\nCampus pickup\nADD\n+\nOptions available\n●\nAloo bonda\n\nA freshly prepared portion of aloo bonda.\n\nCollect 9:30 am\n\n₹20\nCampus pickup\nADD\n+\n●\nVegetable puff\n\nA freshly prepared portion of vegetable puff.\n\nCollect 9:30 am\n\n₹20\nCampus pickup\nADD\n+\n●\nSamosa pair\n\nTwo golden potato samosas, tangy chutney\n\nCollect 9:30 am\n\n₹25\nCampus pickup\nADD\n+\n●\nMedu vada\n\nMedu vada with traditional South Indian accompaniments.\n\nCollect 9:30 am\n\n₹25\nCampus pickup\nADD\n+\nOptions available\n●\nUpma\n\nUpma with traditional South Indian accompaniments.\n\nCollect 9:30 am\n\n₹25\nCampus pickup\nADD\n+\nOptions available\n●\nMirchi bajji\n\nA freshly prepared portion of mirchi bajji.\n\nCollect 9:30 am\n\n₹25\nCampus pickup\nADD\n+\n●\nPunugulu\n\nA freshly prepared portion of punugulu.\n\nCollect 9:30 am\n\n₹25\nCampus pickup\nADD\n+\n●\nVegetable cutlet\n\nA freshly prepared portion of vegetable cutlet.\n\nCollect 9:30 am\n\n₹25\nCampus pickup\nADD\n+\n●\nEgg puff\n\nA freshly prepared portion of egg puff.\n\nCollect 9:30 am\n\n₹25\nCampus pickup\nADD\n+\n●\nIdli & sambar\n\nThree soft idlis with sambar and coconut chutney\n\nCollect 9:30 am\n\n₹35\nCampus pickup\nADD\n+\n●\nVen pongal\n\nVen pongal with traditional South Indian accompaniments.\n\nCollect 9:30 am\n\n₹35\nCampus pickup\nADD\n+\nOptions available\n●\nWatermelon juice\n\nWatermelon juice, made for a refreshing campus break.\n\nCollect 9:30 am\n\n₹35\nCampus pickup\nADD\n+\n●\nMango lassi\n\nMango lassi, made for a refreshing campus break.\n\nCollect 9:30 am\n\n₹40\nCampus pickup\nADD\n+",
+      "axe": []
+    },
+    {
+      "name": "budget",
+      "path": "/food/budget?budget=80",
+      "httpStatus": 200,
+      "screenshot": "docs/qa/phase-ii/student/budget-readonly.png",
+      "width": 1440,
+      "documentWidth": 1440,
+      "h1": "A satisfying break. Within your budget.",
+      "alert": [],
+      "budget": "80",
+      "bodyExcerpt": "Skip to content\nPRIVATE COMPETITION CONCEPT · Fictional menu · No real payments· Demo time 09:20 am\nSwiggy\nCampus\nANITS\nCampus canteen · model\nDiscover\nExplore\nStudent Rewards\nMy orders\nAccount\nCart\n\nBUDGET BUILDER\n\nA satisfying break. Within your budget.\n\nIndividual favourites and thoughtfully paired meals at current prices. No made-up discounts.\n\nYour budget · ₹\nWhat sounds good?\nBest within budget\nQuick snack\nBreakfast\nFilling meal\nMeal and drink\nVegetarian only\nFind combinations\n₹20\n₹30\n₹40\n₹50\n₹60\n₹80\n₹100\n₹150\nGood on their own\n●\nMedu vada\n\nMedu vada with traditional South Indian accompaniments.\n\nCollect 9:30 am\n\n₹25\nCampus pickup\nADD\n+\nOptions available\n●\nUpma\n\nUpma with traditional South Indian accompaniments.\n\nCollect 9:30 am\n\n₹25\nCampus pickup\nADD\n+\nOptions available\n●\nPlain dosa\n\nPlain dosa with traditional South Indian accompaniments.\n\nCollect 9:30 am\n\n₹30\nCampus pickup\nADD\n+\nOptions available\n●\nIdli & sambar\n\nThree soft idlis with sambar and coconut chutney\n\nCollect 9:30 am\n\n₹35\nCampus pickup\nADD\n+\nBetter together, still within budget.\nGinger chai + Medu vada\n₹40\n\n₹40 left in your budget· Collect 9:30 am\n\nAdd this pair\nGinger chai + Upma\n₹40\n\n₹40 left in your budget· Collect 9:30 am\n\nAdd this pair\nMedu vada + Buttermilk\n₹40\n\n₹40 left in your budget· Collect 9:30 am\n\nAdd this pair\nUpma + Buttermilk\n₹40\n\n₹40 left in your budget· Collect 9:30 am\n\nAdd this pair\nGinger chai + Plain dosa + Aloo bonda\n₹65\n\n₹15 left in your budget· Collect 9:30 am\n\nAdd this meal\nPlain dosa + Aloo bonda + Buttermilk\n₹65\n\n₹15 left in your budget· Collect 9:30 am\n\nAdd this meal\nIdli & sambar + Aloo bonda + Filter coffee\n₹75\n\n₹5 left in your budget· Collect 9:30 am\n\nAdd this meal\nIdli & sambar + Vegetable puff + Filter coffee\n₹75\n\n₹5 left in your budget· Collect 9:30 am\n\nAdd this meal",
+      "axe": []
+    },
+    {
+      "name": "together",
+      "path": "/together",
+      "httpStatus": 200,
+      "screenshot": "docs/qa/phase-ii/student/together-readonly.png",
+      "width": 1440,
+      "documentWidth": 1440,
+      "h1": "Your friends. Your break.",
+      "alert": [],
+      "slotCount": 22,
+      "bodyExcerpt": "Skip to content\nPRIVATE COMPETITION CONCEPT · Fictional menu · No real payments· Demo time 09:20 am\nSwiggy\nCampus\nANITS\nCampus canteen · model\nDiscover\nExplore\nStudent Rewards\nMy orders\nAccount\nCart\n\nCAMPUS TOGETHER\n\nYour friends. Your break.\n\nPick a collection time, invite your people and order separately. Everyone keeps their own bill and pickup pass.\n\n01 · MAKE A PLAN\nStart a lunch plan\nPreferred collection · Asia/Kolkata\n9:35 am\n9:40 am\n9:45 am\n9:50 am\n9:55 am\n10:00 am\n10:05 am\n10:10 am\n10:15 am\n10:20 am\n10:25 am\n10:30 am\n10:35 am\n10:40 am\n10:45 am\n10:50 am\n10:55 am\n11:00 am\n11:05 am\n11:10 am\n11:15 am\n11:20 am\n\nTimes follow the campus clock. Each person’s checkout still checks food and capacity.\n\nCreate private invitation\n02 · JOIN YOUR PEOPLE\nHave an invitation?\nPrivate group code or link\n\nPaste exactly what your friend shared. Both codes and private invitation links work.\n\nJoin friends\nJoining doesn’t reserve food or guarantee a collection time. Only group counts and the preferred collection are shared.",
+      "axe": []
+    },
+    {
+      "name": "rewards",
+      "path": "/rewards",
+      "httpStatus": 200,
+      "screenshot": "docs/qa/phase-ii/student/rewards-readonly.png",
+      "width": 1440,
+      "documentWidth": 1440,
+      "h1": "A little more in every break.",
+      "alert": [],
+      "bodyExcerpt": "Skip to content\nPRIVATE COMPETITION CONCEPT · Fictional menu · No real payments· Demo time 09:20 am\nSwiggy\nCampus\nANITS\nCampus canteen · model\nDiscover\nExplore\nStudent Rewards\nMy orders\nAccount\nCart\n\nSTUDENT REWARDS · PROPOSED CAMPUS BENEFITS\n\nA little more in every break.\n\nReal ledger. Fictional credits. Campus Rewards is our competition proposal, separate from official Swiggy benefits.\n\nYOUR AVAILABLE CAMPUS CREDITS\n0credits\n\n₹0 simulated value · 100 credits = ₹1 in this demo\n\nClaim up to 500 demo credits\nSimple, transparent benefits.\nEarn 2% of the simulated amount paid after your order is collected.\nUse up to 10% of a bill, capped at ₹20.\nMinimum food subtotal ₹20.\nCancelled orders restore redeemed credits once. Unpaid holds release them on expiry.\nCredits are funded from a capped fictional campaign. No cash-out or real-world monetary value.\nYour rewards history\nNo rewards activity yet. Claim your demo welcome benefit to get started.\nOfficial Swiggy Student Rewards\n\nSwiggy has previously offered verified student benefits. This prototype has no authorized Student Rewards integration or official benefit entitlement.\nRead the official historical announcement\n.",
+      "axe": []
+    },
+    {
+      "name": "cart",
+      "path": "/cart",
+      "httpStatus": 200,
+      "screenshot": "docs/qa/phase-ii/student/cart-readonly.png",
+      "width": 1440,
+      "documentWidth": 1440,
+      "h1": "Your cart.",
+      "alert": [],
+      "bodyExcerpt": "Skip to content\nPRIVATE COMPETITION CONCEPT · Fictional menu · No real payments· Demo time 09:20 am\nSwiggy\nCampus\nANITS\nCampus canteen · model\nDiscover\nExplore\nStudent Rewards\nMy orders\nAccount\nCart\n← Add more food\n\nCAMPUS CANTEEN · SELF PICKUP\n\nYour cart.\nYour next break starts with a bite.\n\nChoose your favourites or let Budget Builder find a meal that fits.\n\nExplore food\nBuild a budget meal",
+      "axe": []
+    },
+    {
+      "name": "plain-dosa",
+      "path": "/vendor/campus-canteen?item=30000000-0000-4000-8000-000000000001",
+      "httpStatus": 200,
+      "screenshot": "docs/qa/phase-ii/student/plain-dosa-readonly.png",
+      "width": 1440,
+      "documentWidth": 1440,
+      "h1": "Campus Canteen",
+      "alert": [],
+      "bodyExcerpt": "ryani\n\nVegetable biryani, a satisfying campus lunch portion.\n\n₹65\nCampus pickup\nADD\n+\nOptions available\n●\nEgg fried rice\n\nEgg fried rice, a satisfying campus lunch portion.\n\n₹70\nCampus pickup\nADD\n+\nOptions available\n●\nChicken fried rice\n\nChicken fried rice, a satisfying campus lunch portion.\n\n₹90\nCampus pickup\nADD\n+\nOptions available\n●\nVegetable noodles\n\nVegetable noodles, a satisfying campus lunch portion.\n\n₹55\nCampus pickup\nADD\n+\nOptions available\n●\nEgg noodles\n\nEgg noodles, a satisfying campus lunch portion.\n\n₹70\nCampus pickup\nADD\n+\nOptions available\n●\nAloo bonda\n\nA freshly prepared portion of aloo bonda.\n\n₹20\nCampus pickup\nADD\n+\n●\nMirchi bajji\n\nA freshly prepared portion of mirchi bajji.\n\n₹25\nCampus pickup\nADD\n+\n●\nPunugulu\n\nA freshly prepared portion of punugulu.\n\n₹25\nCampus pickup\nADD\n+\n●\nVegetable cutlet\n\nA freshly prepared portion of vegetable cutlet.\n\n₹25\nCampus pickup\nADD\n+\n●\nBread omelette\n\nA freshly prepared portion of bread omelette.\n\n₹40\nCampus pickup\nADD\n+\n●\nEgg puff\n\nA freshly prepared portion of egg puff.\n\n₹25\nCampus pickup\nADD\n+\n●\nVegetable puff\n\nA freshly prepared portion of vegetable puff.\n\n₹20\nCampus pickup\nADD\n+\n●\nGrilled vegetable sandwich\n\nA freshly prepared portion of grilled vegetable sandwich.\n\n₹45\nCampus pickup\nADD\n+\n●\nPaneer roll\n\nA freshly prepared portion of paneer roll.\n\n₹65\nCampus pickup\nADD\n+\n●\nChicken roll\n\nA freshly prepared portion of chicken roll.\n\n₹80\nCampus pickup\nADD\n+\n●\nFilter coffee\n\nFilter coffee, made for a refreshing campus break.\n\n₹20\nCampus pickup\nADD\n+\nOptions available\n●\nButtermilk\n\nButtermilk, made for a refreshing campus break.\n\n₹15\nCampus pickup\nADD\n+\n●\nMango lassi\n\nMango lassi, made for a refreshing campus break.\n\n₹40\nCampus pickup\nADD\n+\n●\nRose milk\n\nRose milk, made for a refreshing campus break.\n\n₹30\nCampus pickup\nADD\n+\nOptions available\n●\nCold coffee\n\nCold coffee, made for a refreshing campus break.\n\n₹45\nCampus pickup\nADD\n+\nOptions available\n●\nOrange juice\n\nOrange juice, made for a refreshing campus break.\n\n₹40\nCampus pickup\nADD\n+\n●\nWatermelon juice\n\nWatermelon juice, made for a refreshing campus break.\n\n₹35\nCampus pickup\nADD\n+\n●\nGulab jamun\n\nA freshly prepared portion of gulab jamun.\n\n₹25\nCampus pickup\nADD\n+\n●\nRava kesari\n\nA freshly prepared portion of rava kesari.\n\n₹25\nCampus pickup\nADD\n+\n●\nFresh fruit bowl\n\nA freshly prepared portion of fresh fruit bowl.\n\n₹40\nCampus pickup\nADD\n+\n●\nChocolate milkshake\n\nChocolate milkshake, made for a refreshing campus break.\n\n₹55\nCampus pickup\nADD\n+\nOptions available",
+      "axe": []
+    },
+    {
+      "name": "curd-rice",
+      "path": "/vendor/campus-canteen?item=30000000-0000-4000-8000-000000000010",
+      "httpStatus": 200,
+      "screenshot": "docs/qa/phase-ii/student/curd-rice-readonly.png",
+      "width": 1440,
+      "documentWidth": 1440,
+      "h1": "Campus Canteen",
+      "alert": [],
+      "bodyExcerpt": "ryani\n\nVegetable biryani, a satisfying campus lunch portion.\n\n₹65\nCampus pickup\nADD\n+\nOptions available\n●\nEgg fried rice\n\nEgg fried rice, a satisfying campus lunch portion.\n\n₹70\nCampus pickup\nADD\n+\nOptions available\n●\nChicken fried rice\n\nChicken fried rice, a satisfying campus lunch portion.\n\n₹90\nCampus pickup\nADD\n+\nOptions available\n●\nVegetable noodles\n\nVegetable noodles, a satisfying campus lunch portion.\n\n₹55\nCampus pickup\nADD\n+\nOptions available\n●\nEgg noodles\n\nEgg noodles, a satisfying campus lunch portion.\n\n₹70\nCampus pickup\nADD\n+\nOptions available\n●\nAloo bonda\n\nA freshly prepared portion of aloo bonda.\n\n₹20\nCampus pickup\nADD\n+\n●\nMirchi bajji\n\nA freshly prepared portion of mirchi bajji.\n\n₹25\nCampus pickup\nADD\n+\n●\nPunugulu\n\nA freshly prepared portion of punugulu.\n\n₹25\nCampus pickup\nADD\n+\n●\nVegetable cutlet\n\nA freshly prepared portion of vegetable cutlet.\n\n₹25\nCampus pickup\nADD\n+\n●\nBread omelette\n\nA freshly prepared portion of bread omelette.\n\n₹40\nCampus pickup\nADD\n+\n●\nEgg puff\n\nA freshly prepared portion of egg puff.\n\n₹25\nCampus pickup\nADD\n+\n●\nVegetable puff\n\nA freshly prepared portion of vegetable puff.\n\n₹20\nCampus pickup\nADD\n+\n●\nGrilled vegetable sandwich\n\nA freshly prepared portion of grilled vegetable sandwich.\n\n₹45\nCampus pickup\nADD\n+\n●\nPaneer roll\n\nA freshly prepared portion of paneer roll.\n\n₹65\nCampus pickup\nADD\n+\n●\nChicken roll\n\nA freshly prepared portion of chicken roll.\n\n₹80\nCampus pickup\nADD\n+\n●\nFilter coffee\n\nFilter coffee, made for a refreshing campus break.\n\n₹20\nCampus pickup\nADD\n+\nOptions available\n●\nButtermilk\n\nButtermilk, made for a refreshing campus break.\n\n₹15\nCampus pickup\nADD\n+\n●\nMango lassi\n\nMango lassi, made for a refreshing campus break.\n\n₹40\nCampus pickup\nADD\n+\n●\nRose milk\n\nRose milk, made for a refreshing campus break.\n\n₹30\nCampus pickup\nADD\n+\nOptions available\n●\nCold coffee\n\nCold coffee, made for a refreshing campus break.\n\n₹45\nCampus pickup\nADD\n+\nOptions available\n●\nOrange juice\n\nOrange juice, made for a refreshing campus break.\n\n₹40\nCampus pickup\nADD\n+\n●\nWatermelon juice\n\nWatermelon juice, made for a refreshing campus break.\n\n₹35\nCampus pickup\nADD\n+\n●\nGulab jamun\n\nA freshly prepared portion of gulab jamun.\n\n₹25\nCampus pickup\nADD\n+\n●\nRava kesari\n\nA freshly prepared portion of rava kesari.\n\n₹25\nCampus pickup\nADD\n+\n●\nFresh fruit bowl\n\nA freshly prepared portion of fresh fruit bowl.\n\n₹40\nCampus pickup\nADD\n+\n●\nChocolate milkshake\n\nChocolate milkshake, made for a refreshing campus break.\n\n₹55\nCampus pickup\nADD\n+\nOptions available",
+      "axe": []
+    }
+  ],
+  "pageErrors": [],
+  "consoleErrors": [],
+  "requestFailures": [
+    {
+      "url": "http://127.0.0.1:5173/.svelte-kit/generated/dev/client/nodes/22.js",
+      "message": "net::ERR_ABORTED"
+    }
+  ],
+  "visualReview": {
+    "inspected": [
+      "mobile/home-390-viewport.png",
+      "student/home-1440-viewport.png",
+      "student/plain-dosa-readonly.png",
+      "student/quickpick-readonly.png",
+      "mobile/plain-dosa-390-readonly.png"
+    ],
+    "findings": [
+      "390px: logo, hero photography, primary action and bottom navigation are visible and do not overlap; feature rail intentionally scrolls horizontally.",
+      "1440px: coherent header, realistic food photography, readable hero and distinct feature links; no clipping in viewport.",
+      "Account icon link has no discernible name at mobile breakpoint; axe serious link-name finding recorded.",
+      "Detail pages include a complete48-item catalogue beneath the selected food; full-page captures show blank offscreen lazy-image placeholders until those areas are scrolled. This is a screenshot-capture state, not verified broken images.",
+      "390px food detail: image renders about358px wide by720px tall because HTML height720 remains in effect while CSS sets onlywidth100%/aspect-ratio; photo should useheight:auto to avoid the oversized crop. This is an observed layout defect reported toimplementation."
+    ],
+    "notVerified": [
+      "Commerce interactions, selected-option persistence, cart synchronization and claims were deliberately not exercised by this read-only pass.",
+      "No physical camera/device or assistive-technology test."
+    ],
+    "historicalNavigationFailure": "First /login navigation waited for load and timed out; a repeat using DOMContentLoaded succeeded. Health and curl login returned200.",
+    "mobileAdditionalChecks": "QuickPick/rewards/detail390: bodywidth390, nooverflow; allsameaccountlink-name serious finding, nootheraxeviolations."
+  },
+  "mobileRoutes": [
+    {
+      "name": "quickpick",
+      "path": "/food/quickpick?minutes=60&budget=1000",
+      "screenshot": "docs/qa/phase-ii/mobile/quickpick-390-readonly.png",
+      "width": 390,
+      "documentWidth": 390,
+      "axe": [
+        {
+          "id": "link-name",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".account"
+              ],
+              "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "rewards",
+      "path": "/rewards",
+      "screenshot": "docs/qa/phase-ii/mobile/rewards-390-readonly.png",
+      "width": 390,
+      "documentWidth": 390,
+      "axe": [
+        {
+          "id": "link-name",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".account"
+              ],
+              "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "plain-dosa",
+      "path": "/vendor/campus-canteen?item=30000000-0000-4000-8000-000000000001",
+      "screenshot": "docs/qa/phase-ii/mobile/plain-dosa-390-readonly.png",
+      "width": 390,
+      "documentWidth": 390,
+      "axe": [
+        {
+          "id": "link-name",
+          "impact": "serious",
+          "nodes": [
+            {
+              "target": [
+                ".account"
+              ],
+              "failureSummary": "Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-06T07:04:45.639Z",
+  "samples": {
+    "/": {
+      "cold": 480,
+      "warm": [
+        249,
+        273,
+        256,
+        213,
+        253
+      ],
+      "median": 253,
+      "p95": 273
+    },
+    "/food/budget?budget=80": {
+      "cold": 1778,
+      "warm": [
+        1421,
+        1409,
+        1414,
+        1338,
+        1278
+      ],
+      "median": 1409,
+      "p95": 1421
+    },
+    "/food/quickpick?minutes=10&budget=80": {
+      "cold": 2655,
+      "warm": [
+        3353,
+        2716,
+        2594,
+        3115,
+        3725
+      ],
+      "median": 3115,
+      "p95": 3725
+    }
+  },
+  "errors": [],
+  "failed": [
+    {
+      "path": "/api/cart",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/api/cart",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/api/cart",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "path": "/api/cart",
+      "error": "net::ERR_ABORTED"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "at": "2026-12-06T07:37:55.320Z",
+  "accounts": [
+    {
+      "account": "student@campus.test",
+      "role": "student",
+      "auth": true,
+      "realtime": "SUBSCRIBED"
+    },
+    {
+      "account": "student2@campus.test",
+      "role": "student",
+      "auth": true,
+      "realtime": null
+    },
+    {
+      "account": "manager@campus.test",
+      "role": "manager",
+      "auth": true,
+      "realtime": null
+    },
+    {
+      "account": "kitchen@campus.test",
+      "role": "kitchen",
+      "auth": true,
+      "realtime": "SUBSCRIBED"
+    },
+    {
+      "account": "pickup@campus.test",
+      "role": "pickup",
+      "auth": true,
+      "realtime": null
+    },
+    {
+      "account": "display@campus.test",
+      "role": "display",
+      "auth": true,
+      "realtime": null
+    },
+    {
+      "account": "admin@campus.test",
+      "role": "admin",
+      "auth": true,
+      "realtime": null
+    },
+    {
+      "account": "operator@campus.test",
+      "role": "operator",
+      "auth": true,
+      "realtime": null
+    },
+    {
+      "account": "walkthrough@campus.test",
+      "role": "student",
+      "auth": true,
+      "realtime": null
+    }
+  ],
+  "snapshot": {
+    "business_now": "2026-12-07T04:30:00.260Z",
+    "frozen": true,
+    "counter": "Counter A",
+    "migrations": "37",
+    "active_foods": "48",
+    "counter_restore_audits": "1"
+  },
+  "containers": [
+    "supabase_db_SwiggyCampus | Up 54 minutes (healthy) | 127.0.0.1:56322->5432/tcp",
+    "supabase_kong_SwiggyCampus | Up 54 minutes (healthy) | 127.0.0.1:56321->8000/tcp",
+    "supabase_rest_SwiggyCampus | Up 54 minutes | 3000/tcp",
+    "supabase_realtime_SwiggyCampus | Up 54 minutes (healthy) | 4000/tcp",
+    "supabase_auth_SwiggyCampus | Up 54 minutes (healthy) | 9999/tcp"
+  ],
+  "health": {
+    "status": "ok",
+    "database": true,
+    "mode": "private-demo"
+  },
+  "homepage": 200
+}

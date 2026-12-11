@@ -1,0 +1,96 @@
+{
+  "navigation": [
+    {
+      "duration": 345.39999997615814,
+      "domContentLoaded": 265.5
+    }
+  ],
+  "scripts": [
+    {
+      "url": "/_app/immutable/entry/start.92iRJad1.js",
+      "bytes": 300
+    },
+    {
+      "url": "/_app/immutable/entry/payload.DSmR2FwN.js",
+      "bytes": 60
+    },
+    {
+      "url": "/_app/immutable/chunks/DUTjbZNf.js",
+      "bytes": 765
+    },
+    {
+      "url": "/_app/immutable/chunks/CtzKREi-.js",
+      "bytes": 56
+    },
+    {
+      "url": "/_app/immutable/entry/app.CL7Kch4p.js",
+      "bytes": 1438
+    },
+    {
+      "url": "/_app/immutable/chunks/c2HrKoS-.js",
+      "bytes": 1804
+    },
+    {
+      "url": "/_app/immutable/chunks/CQjgEH4D.js",
+      "bytes": 13838
+    },
+    {
+      "url": "/_app/immutable/chunks/CO1TJFrD.js",
+      "bytes": 22001
+    },
+    {
+      "url": "/_app/immutable/nodes/0.Bi3oXHt8.js",
+      "bytes": 3540
+    },
+    {
+      "url": "/_app/immutable/chunks/BLKQWuXF.js",
+      "bytes": 26
+    },
+    {
+      "url": "/_app/immutable/chunks/C9rkFKVv.js",
+      "bytes": 390
+    },
+    {
+      "url": "/_app/immutable/chunks/BXrcwEzT.js",
+      "bytes": 1613
+    },
+    {
+      "url": "/_app/immutable/chunks/C2kliZXv.js",
+      "bytes": 185
+    },
+    {
+      "url": "/_app/immutable/chunks/D26e2Ove.js",
+      "bytes": 297
+    },
+    {
+      "url": "/_app/immutable/chunks/O5CoPcuC.js",
+      "bytes": 1503
+    },
+    {
+      "url": "/_app/immutable/nodes/2.eFbCi5L7.js",
+      "bytes": 2558
+    },
+    {
+      "url": "/_app/immutable/chunks/C8AcU8gg.js",
+      "bytes": 3285
+    },
+    {
+      "url": "/_app/immutable/chunks/elQG3GEB.js",
+      "bytes": 342
+    },
+    {
+      "url": "/_app/immutable/chunks/FyV7RhNL.js",
+      "bytes": 638
+    },
+    {
+      "url": "/_app/immutable/chunks/BSzBjvzI.js",
+      "bytes": 998
+    },
+    {
+      "url": "/_app/immutable/nodes/1.CfHOVkAq.js",
+      "bytes": 423
+    }
+  ],
+  "width": 1280,
+  "overflow": false
+}

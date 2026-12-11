@@ -1,0 +1,48 @@
+{
+  "at": "2026-12-02T20:34:33.782Z",
+  "observed": {
+    "typecheck": {
+      "errors": 0,
+      "warnings": 0
+    },
+    "eslint": "pass",
+    "productionBuild": "pass",
+    "unit": 25,
+    "originalDatabase": 36,
+    "phaseIIDatabase": 29,
+    "authenticatedConcurrency": 7,
+    "browser": {
+      "passed": 32,
+      "failed": 0,
+      "skipped": 0,
+      "duration": "1.9 minutes"
+    }
+  },
+  "concurrency": {
+    "command": "npm.cmd run test:db:concurrency",
+    "checks": [
+      "Eight concurrent Auth cart deltas",
+      "Six identical-nonce cart replays",
+      "Four concurrent welcome claims",
+      "Competing reward reservations",
+      "Concurrent signed payment callbacks",
+      "Concurrent cancellation",
+      "Auth invitation join blocks on closure and rejects after commit"
+    ],
+    "fixture": "Dedicated real Auth QA users; inactive labelled stock fixture retained; closure lock coordinated by SQL transaction."
+  },
+  "localAdvisors": [
+    {
+      "name": "security-advisor",
+      "status": 0
+    },
+    {
+      "name": "performance-advisor",
+      "status": 0
+    },
+    {
+      "name": "sql-lint",
+      "status": 0
+    }
+  ]
+}

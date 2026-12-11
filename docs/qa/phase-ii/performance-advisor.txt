@@ -1,0 +1,3 @@
+{"issues":[],"checks":[{"type":"performance","status":"complete"}],"message":"issues","target":{"kind":"local","host":"127.0.0.1","port":56322}}
+[task] start: Checking project issues
+Target: local stack (127.0.0.1:56322)

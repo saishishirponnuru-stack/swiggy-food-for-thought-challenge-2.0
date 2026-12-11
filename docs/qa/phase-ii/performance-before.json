@@ -1,0 +1,91 @@
+{
+  "phase": "before",
+  "at": "2026-12-02T19:13:13.240Z",
+  "conditions": "Production adapter-node on loopback4173, Chromium,1440x900,no throttling,fresh context per navigation,normal lazy loading,2s resource window,3 runs each anonymous and authenticated QA student. Before/after is specifically root-loading optimization; historical Phase I capture is not a controlled pair.",
+  "records": [
+    {
+      "role": "anonymous",
+      "run": 1,
+      "domContentLoaded": 61,
+      "ttfb": 23,
+      "lcp": 236,
+      "cls": 0.00034681517047646605,
+      "jsTransfer": 61742,
+      "imageTransfer": 945392,
+      "totalTransfer": 1165266,
+      "requests": 45,
+      "overflow": false,
+      "searchLatency": 166.69999999925494
+    },
+    {
+      "role": "anonymous",
+      "run": 2,
+      "domContentLoaded": 71.39999999850988,
+      "ttfb": 25.699999999254942,
+      "lcp": 240,
+      "cls": 0.00034681517047646605,
+      "jsTransfer": 61742,
+      "imageTransfer": 945392,
+      "totalTransfer": 1165266,
+      "requests": 45,
+      "overflow": false,
+      "searchLatency": 165.19999999925494
+    },
+    {
+      "role": "anonymous",
+      "run": 3,
+      "domContentLoaded": 56.5,
+      "ttfb": 18.899999998509884,
+      "lcp": 240,
+      "cls": 0.00034681517047646605,
+      "jsTransfer": 61742,
+      "imageTransfer": 945392,
+      "totalTransfer": 1165266,
+      "requests": 45,
+      "overflow": false,
+      "searchLatency": 163.80000000074506
+    },
+    {
+      "role": "student",
+      "run": 1,
+      "domContentLoaded": 110.09999999776483,
+      "ttfb": 72.89999999850988,
+      "lcp": 284,
+      "cls": 0.0004143550166377315,
+      "jsTransfer": 61742,
+      "imageTransfer": 945392,
+      "totalTransfer": 1166522,
+      "requests": 45,
+      "overflow": false,
+      "searchLatency": 167
+    },
+    {
+      "role": "student",
+      "run": 2,
+      "domContentLoaded": 372.30000000074506,
+      "ttfb": 121,
+      "lcp": 408,
+      "cls": 0.0004143550166377315,
+      "jsTransfer": 61742,
+      "imageTransfer": 945392,
+      "totalTransfer": 1166522,
+      "requests": 45,
+      "overflow": false,
+      "searchLatency": 167.59999999776483
+    },
+    {
+      "role": "student",
+      "run": 3,
+      "domContentLoaded": 373.80000000074506,
+      "ttfb": 112.39999999850988,
+      "lcp": 416,
+      "cls": 0.00038528556248124574,
+      "jsTransfer": 61742,
+      "imageTransfer": 945392,
+      "totalTransfer": 1166522,
+      "requests": 45,
+      "overflow": false,
+      "searchLatency": 153.89999999850988
+    }
+  ]
+}

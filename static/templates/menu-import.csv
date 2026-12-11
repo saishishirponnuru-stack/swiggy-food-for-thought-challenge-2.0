@@ -1,0 +1,2 @@
+id,name,description,category,price,stock,vegetarian,active,station,minutes,image
+20000000-0000-4000-8000-000000000001,Masala dosa,"Crisp dosa, potato masala, chutney & sambar",Breakfast,4500,60,true,true,griddle,4,dosa

@@ -1,0 +1,41 @@
+
+> swiggy-campus-private@0.1.0 test:db
+> tsx scripts/test-db.ts
+
+PASS Anonymous direct order reads denied
+PASS Server recomputes feasible windows without reserving stock
+PASS Two independent students compete for the final item atomically
+PASS Ownership blocks other student direct RPC and RLS reads
+PASS Public display tokens cannot identify two orders at the same vendor on one day
+PASS Failure and pending never confirm fulfilment
+PASS Unsigned direct payment callback cannot confirm an order
+PASS Successful demo payment and duplicate callback are idempotent
+PASS Student cannot mutate kitchen state through RPC or REST
+PASS Preparation cannot start before its reserved resource interval
+PASS Kitchen requires all item jobs before READY
+PASS Pickup pass rotation revokes old secret; lookup does not redeem
+PASS Public board projection has no owner, order ID, price or credential
+PASS Atomic handover permits one collector and rejects duplicate
+PASS Cancellation after preparation cannot restock perishable food
+PASS Retrying reserve key cannot double decrement stock
+PASS Paid cancellation refunds once and conserves stock
+PASS Expired hold releases stock once and rejects a late payment
+PASS Price revalidation rejects stale client total
+PASS Protected packing allocation cannot be consumed by digital checkouts
+PASS Paused station stops new offers and closed hours reject reservations
+PASS Pickup credentials cannot be used by students
+PASS User-editable metadata cannot confer merchant privileges
+PASS Group joining reserves nothing and discloses no peer payment details
+PASS Group order pays separately and cannot silently move a confirmed window
+PASS Expired group code cannot be used to join
+PASS Drop cap and normal capacity admit at most one competing portion
+PASS Drop cancellation releases its cap without double inventory decrement
+PASS Protected walk-in item stock cannot be sold digitally
+PASS Pickup rejects the correct credential at the wrong vendor
+PASS CSV import is atomic and rejects unauthorized merchants or foreign item IDs
+PASS Capacity reduction cannot invalidate existing commitments
+PASS Background expiry uses the same idempotent release path without a student request
+PASS Expired ready hold and expired pickup credentials are refused; disposal refunds without restock
+PASS Database composite foreign keys reject cross-campus order relationships
+PASS Inventory equals initial fixture stock plus all immutable ledger deltas
+36 passed, 0 failed. DB fixture retained inactive for audit.

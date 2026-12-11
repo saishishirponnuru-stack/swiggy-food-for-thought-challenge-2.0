@@ -1,0 +1,49 @@
+{
+  "at": "2026-12-06T07:37:20.943Z",
+  "errors": [],
+  "failures": [],
+  "badResponses": [],
+  "routeTiming": "app;dur=91.3, upstream;dur=111.6;desc=\"7 local service calls\"",
+  "load": {
+    "ttfbMs": 94.69999998807907,
+    "domContentLoadedMs": 229.19999998807907,
+    "interactiveMs": 282.80000001192093,
+    "responseEndToMountMs": 187.69999998807907,
+    "jsBytes": 59635,
+    "imageBytes": 296672,
+    "scriptRequests": 20
+  },
+  "chipMs": [
+    92,
+    69,
+    62,
+    90,
+    44,
+    80,
+    46,
+    94
+  ],
+  "chipRouteReads": 0,
+  "chipLayout": {
+    "count": 10,
+    "layoutMs": 7.120000000000001,
+    "styleMs": 4.170000000000001
+  },
+  "cartAdd": {
+    "ms": 77,
+    "serverTiming": "app;dur=72.3, upstream;dur=66.8;desc=\"5 local service calls\""
+  },
+  "cartUndo": {
+    "ms": 90,
+    "serverTiming": "app;dur=84.7, upstream;dur=80.1;desc=\"4 local service calls\""
+  },
+  "sqlMs": {
+    "catalogue": 1.021,
+    "scheduler": 9.737
+  },
+  "idleRealtime": {
+    "intervalSeconds": 16,
+    "dataReads": 1,
+    "routeTiming": "app;dur=130.0, upstream;dur=207.0;desc=\"9 local service calls\""
+  }
+}

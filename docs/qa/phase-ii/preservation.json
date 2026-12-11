@@ -1,0 +1,30 @@
+{
+  "at": "2026-12-02T20:34:30.990Z",
+  "method": "Read-only SELECT comparison of primary identifiers decoded from the pre-Phase-II recovery checkpoint; no restoration or data writes.",
+  "orders": {
+    "original": 64,
+    "preserved": 64
+  },
+  "accounts": {
+    "original": 11,
+    "preserved": 11
+  },
+  "migrations": {
+    "original": 11,
+    "preserved": 11
+  },
+  "current": {
+    "orders": "285",
+    "accounts": "23",
+    "migrations": "32",
+    "consumer_foods": "52"
+  },
+  "environmentUnchanged": true,
+  "originalMigrationFilesUnchanged": true,
+  "packageLockUnchanged": true,
+  "supabaseConfigurationUnchanged": true,
+  "clientSecretScan": {
+    "files": 60,
+    "privateSecretsFound": false
+  }
+}

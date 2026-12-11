@@ -1,0 +1,148 @@
+Phase III · final local production verification. Only result lines are retained; full test source is in the workspace.
+
+unit
+ Test Files  5 passed (5)
+      Tests  25 passed (25)
+
+db
+PASS Anonymous direct order reads denied
+PASS Server recomputes feasible windows without reserving stock
+PASS Two independent students compete for the final item atomically
+PASS Ownership blocks other student direct RPC and RLS reads
+PASS Public display tokens cannot identify two orders at the same vendor on one day
+PASS Failure and pending never confirm fulfilment
+PASS Unsigned direct payment callback cannot confirm an order
+PASS Successful demo payment and duplicate callback are idempotent
+PASS Student cannot mutate kitchen state through RPC or REST
+PASS Preparation cannot start before its reserved resource interval
+PASS Kitchen requires all item jobs before READY
+PASS Pickup pass rotation revokes old secret; lookup does not redeem
+PASS Public board projection has no owner, order ID, price or credential
+PASS Atomic handover permits one collector and rejects duplicate
+PASS Cancellation after preparation cannot restock perishable food
+PASS Retrying reserve key cannot double decrement stock
+PASS Paid cancellation refunds once and conserves stock
+PASS Expired hold releases stock once and rejects a late payment
+PASS Price revalidation rejects stale client total
+PASS Protected packing allocation cannot be consumed by digital checkouts
+PASS Paused station stops new offers and closed hours reject reservations
+PASS Pickup credentials cannot be used by students
+PASS User-editable metadata cannot confer merchant privileges
+PASS Group joining reserves nothing and discloses no peer payment details
+PASS Group order pays separately and cannot silently move a confirmed window
+PASS Expired group code cannot be used to join
+PASS Drop cap and normal capacity admit at most one competing portion
+PASS Drop cancellation releases its cap without double inventory decrement
+PASS Protected walk-in item stock cannot be sold digitally
+PASS Pickup rejects the correct credential at the wrong vendor
+PASS CSV import is atomic and rejects unauthorized merchants or foreign item IDs
+PASS Capacity reduction cannot invalidate existing commitments
+PASS Background expiry uses the same idempotent release path without a student request
+PASS Expired ready hold and expired pickup credentials are refused; disposal refunds without restock
+PASS Database composite foreign keys reject cross-campus order relationships
+PASS Inventory equals initial fixture stock plus all immutable ledger deltas
+36 passed, 0 failed. DB fixture retained inactive for audit.
+
+db2
+PASS Configured price tampering is rejected by the actual admission function
+PASS Unknown or disabled choices are rejected
+PASS Variant inventory and immutable configured snapshot survive reserve/cancel exactly
+PASS Different configurations stay distinct with one conserved per-item ledger event
+PASS Cart nonce replay cannot double-add and changed-payload reuse is rejected
+PASS A failed combination add rolls back every component
+PASS Quantity remains bounded across distinct configurations
+PASS Rewards welcome grant is auditable and cannot be claimed twice
+PASS Reward holds, duplicate signed payment and cancellation conserve the balance
+PASS Rewards limit and available balance are checked in the reservation transaction
+PASS Kitchen collection earns only once from the simulated paid amount
+PASS Before-opening high-budget QuickPick returns genuine 09:10 collection at 08:21
+PASS Closed day and too-short break yield honest distinct explanations
+PASS Group options follow business time; legacy code remains valid and peer data private
+PASS Student cannot change campaigns or read another rewards ledger
+PASS Group dates outside ten minutes to two hours are rejected against the business clock
+PASS Expired invitation and closed owner invitation cannot admit another student
+PASS Expired reward hold releases only reserved credits, without a fake refund grant
+PASS Prepared-food disposal restores redeemed credits without restocking perishable food
+PASS Batch cancellation stops new admission and preserves an existing held order
+PASS Campus configuration rejects students and foreign-vendor targets
+PASS Scenario setup is operator-only, additive and idempotent
+PASS Campus role changes are scoped, audited and cannot self-escalate or grant operator
+PASS Repeated QuickPick checks do not consume rate allowance for internal offers
+PASS Newly received notifications remain newest when business time moves backwards
+PASS Capacity visibility is scoped and uses bounded actual allocated resources
+PASS Merchant issue resolution is audited and cannot bypass refund or order-state transitions
+PASS Partner schedule reductions preserve an existing future checkout commitment
+PASS Cart revisions increase on mutation and checkout clear, but not on nonce replay
+29 passed, 0 failed. All Phase II fixture data rolled back.
+
+db3
+PASS Two distinct scenario activations retain the same campaign IDs
+PASS Active and historical campaigns are separated before limiting; neither includes QA campaigns
+PASS Internal scenario dishes are absent from ordinary catalogue selection
+PASS Frozen advancement changes the authoritative revision and exactly five business minutes
+PASS An expired private group invitation stays expired after a rewind
+
+races
+PASS Eight concurrent authenticated deltas conserve the final quantity
+PASS Concurrent replay of one cart nonce adds once
+PASS Concurrent real Auth welcome requests issue one funded grant
+PASS Competing reservations cannot double-spend the available rewards balance
+PASS Concurrent signed callbacks debit credits once
+PASS Concurrent cancellation restores rewards and inventory exactly once
+PASS Authenticated invitation join waits for closure and rejects the closed invitation
+7 passed. Dedicated fictional QA users and inactive ledger-backed fixture retained; original accounts untouched.
+
+browser
+  ok  1 [chromium] › tests\e2e\accessibility-mobile.spec.ts:3:1 › keyboard skip link and reduced-motion styles work (1.9s)
+  ok  2 [chromium] › tests\e2e\accessibility-mobile.spec.ts:18:1 › touch discovery filters work at a phone viewport without overflow (1.9s)
+  ok  3 [chromium] › tests\e2e\accessibility-mobile.spec.ts:40:1 › camera denial guides an authorized pickup operator to the manual fallback (1.8s)
+  ok  4 [chromium] › tests\e2e\core.spec.ts:17:1 › responsive discovery, navigation, search and accessibility (12.2s)
+  ok  5 [chromium] › tests\e2e\core.spec.ts:44:1 › independent student, kitchen, display and pickup sessions complete a real database journey (21.1s)
+  ok  6 [chromium] › tests\e2e\core.spec.ts:159:1 › exposed informational and workbench routes render and restrict roles (5.5s)
+  ok  7 [chromium] › tests\e2e\extended.spec.ts:10:1 › favourites, preferences, QuickPick, budget and MCP fixture work (4.6s)
+  ok  8 [chromium] › tests\e2e\extended.spec.ts:38:1 › Together invitations work across separate accounts and preserve payment privacy (3.1s)
+  ok  9 [chromium] › tests\e2e\extended.spec.ts:58:1 › merchant schedules a drop, student reserves it, cancellation releases it (4.6s)
+  ok 10 [chromium] › tests\e2e\extended.spec.ts:84:1 › Twin worker, economics and institutional aggregates render without browser errors (2.8s)
+  ok 11 [chromium] › tests\e2e\extended.spec.ts:114:1 › offline display becomes safely stale, then reconnects (1.3s)
+  ok 12 [chromium] › tests\e2e\phase-ii.spec.ts:57:1 › all eight responsive widths load the new food identity and images without overflow or axe errors (30.1s)
+  ok 13 [chromium] › tests\e2e\phase-ii.spec.ts:94:1 › search handles aliases and typos; category, price and dietary filters constrain the actual catalogue (1.3s)
+  ok 14 [chromium] › tests\e2e\phase-ii.spec.ts:111:1 › ADD becomes a stepper; rapid deltas, route navigation, reload and another tab preserve exact quantities (4.2s)
+  ok 15 [chromium] › tests\e2e\phase-ii.spec.ts:160:1 › configured portion persists to cart and one real order, with accurate server bill and cancellation (2.6s)
+  ok 16 [chromium] › tests\e2e\phase-ii.spec.ts:187:1 › an unconfirmed cart update survives reload and replays the same nonce exactly once (2.2s)
+  ok 17 [chromium] › tests\e2e\phase-ii.spec.ts:225:1 › QuickPick accepts the reported high budget before opening and explains infeasible short and closed-day breaks (3.1s)
+  ok 18 [chromium] › tests\e2e\phase-ii.spec.ts:243:1 › an interrupted reservation response retries the identical nonce and recovers exactly the original order (2.3s)
+  ok 19 [chromium] › tests\e2e\phase-ii.spec.ts:277:1 › Budget Builder offers singles and coherent pairs/triples and adds an entire pair atomically (1.7s)
+  ok 20 [chromium] › tests\e2e\phase-ii.spec.ts:300:1 › Together uses the exact clipboard code and copied private link across independent accounts; closed and invalid invitations fail gracefully (6.0s)
+  ok 21 [chromium] › tests\e2e\phase-ii.spec.ts:345:1 › reward claim, benefit, signed payment and pre-preparation refund use the actual rewards ledger (4.6s)
+  ok 22 [chromium] › tests\e2e\phase-ii.spec.ts:394:1 › Drops show actual sold-out and cancelled admission states while preserving existing reservations (4.2s)
+  ok 23 [chromium] › tests\e2e\phase-ii.spec.ts:444:1 › campus configuration is reviewed, audited, reflected at collection, then restored (3.0s)
+  ok 24 [chromium] › tests\e2e\phase-ii.spec.ts:475:1 › merchant changes availability and stock through authorized UI and restores the original balance (2.7s)
+  ok 25 [chromium] › tests\e2e\phase-ii.spec.ts:503:1 › mobile cart navigation, keyboard access, reduced motion and persisted sign-in work together (2.8s)
+  ok 26 [chromium] › tests\e2e\phase-ii.spec.ts:545:1 › operational and analysis screens have no critical accessibility errors or browser exceptions (21.7s)
+  ok 27 [chromium] › tests\e2e\phase-ii.spec.ts:573:1 › the structured merchant editor saves real metadata and restores it without changing stock or options (2.8s)
+  ok 28 [chromium] › tests\e2e\phase-ii.spec.ts:597:1 › operator explicitly prepares an additive Drop scenario and the new dishes and batch are genuine database data (2.7s)
+  ok 29 [chromium] › tests\e2e\phase-ii.spec.ts:617:1 › merchant sees committed capacity and inventory history and resolves a real recorded order issue (8.8s)
+  ok 30 [chromium] › tests\e2e\phase-iii.spec.ts:11:1 › visitor and one-click student can plan after closing without privileged access (13.2s)
+  ok 31 [chromium] › tests\e2e\pwa-pos.spec.ts:10:1 › POS attests cash through the same reservation and signed payment path (2.6s)
+  ok 32 [chromium] › tests\e2e\pwa-pos.spec.ts:25:1 › merchant reviews and applies a validated menu CSV (1.9s)
+  ok 33 [chromium] › tests\e2e\pwa-pos.spec.ts:39:1 › production manifest, service worker and private-cache rules are valid (874ms)
+  33 passed (3.2m)
+
+check
+svelte-check found 0 errors and 0 warnings
+
+lint
+eslint . — exit 0
+
+build
+> Using @sveltejs/adapter-node
+✔ done
+
+security
+{"issues":[],"checks":[{"type":"security","status":"complete"}],"message":"issues","target":{"kind":"local","host":"127.0.0.1","port":56322}}
+
+performance
+{"issues":[],"checks":[{"type":"performance","status":"complete"}],"message":"issues","target":{"kind":"local","host":"127.0.0.1","port":56322}}
+
+sql-lint
+{"results":[],"message":"db lint","target":{"kind":"local","host":"127.0.0.1","port":56322}}

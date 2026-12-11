@@ -1,0 +1,293 @@
+{
+  "at": "2026-12-02T20:34:35.760Z",
+  "docker": {
+    "installed": true,
+    "engine": "29.5.3"
+  },
+  "containers": [
+    {
+      "name": "supabase_db_SwiggyCampus",
+      "state": "running",
+      "health": "healthy",
+      "bindings": {
+        "5432/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "56322"
+          }
+        ]
+      },
+      "volumes": [
+        "supabase_db_SwiggyCampus"
+      ],
+      "networks": [
+        "campus_private_local"
+      ]
+    },
+    {
+      "name": "supabase_kong_SwiggyCampus",
+      "state": "running",
+      "health": "healthy",
+      "bindings": {
+        "8000/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "56321"
+          }
+        ]
+      },
+      "volumes": [],
+      "networks": [
+        "campus_private_local"
+      ]
+    },
+    {
+      "name": "supabase_auth_SwiggyCampus",
+      "state": "running",
+      "health": "healthy",
+      "bindings": {},
+      "volumes": [],
+      "networks": [
+        "campus_private_local"
+      ]
+    },
+    {
+      "name": "supabase_rest_SwiggyCampus",
+      "state": "running",
+      "health": "not-configured",
+      "bindings": {},
+      "volumes": [],
+      "networks": [
+        "campus_private_local"
+      ]
+    },
+    {
+      "name": "supabase_realtime_SwiggyCampus",
+      "state": "running",
+      "health": "healthy",
+      "bindings": {},
+      "volumes": [],
+      "networks": [
+        "campus_private_local"
+      ]
+    }
+  ],
+  "network": {
+    "name": "campus_private_local",
+    "ipv6": false,
+    "options": {
+      "com.docker.network.bridge.host_binding_ipv4": "127.0.0.1",
+      "com.docker.network.enable_ipv4": "true",
+      "com.docker.network.enable_ipv6": "false"
+    }
+  },
+  "accounts": [
+    {
+      "email": "student@campus.test",
+      "role": "student",
+      "auth": "verified",
+      "realtime": "SUBSCRIBED"
+    },
+    {
+      "email": "student2@campus.test",
+      "role": "student",
+      "auth": "verified",
+      "realtime": "not-checked"
+    },
+    {
+      "email": "manager@campus.test",
+      "role": "manager",
+      "auth": "verified",
+      "realtime": "not-checked"
+    },
+    {
+      "email": "kitchen@campus.test",
+      "role": "kitchen",
+      "auth": "verified",
+      "realtime": "SUBSCRIBED"
+    },
+    {
+      "email": "pickup@campus.test",
+      "role": "pickup",
+      "auth": "verified",
+      "realtime": "not-checked"
+    },
+    {
+      "email": "display@campus.test",
+      "role": "display",
+      "auth": "verified",
+      "realtime": "not-checked"
+    },
+    {
+      "email": "admin@campus.test",
+      "role": "admin",
+      "auth": "verified",
+      "realtime": "not-checked"
+    },
+    {
+      "email": "operator@campus.test",
+      "role": "operator",
+      "auth": "verified",
+      "realtime": "not-checked"
+    }
+  ],
+  "paymentSecretMatchesDatabase": true,
+  "environmentVariables": {
+    "dedicatedLocalSupabase": true,
+    "demoMode": true,
+    "privateKeysPresent": true
+  },
+  "jobs": [
+    {
+      "jobname": "campus-demo-expiry",
+      "active": true
+    },
+    {
+      "jobname": "campus-drop-reminders",
+      "active": true
+    }
+  ],
+  "migrations": [
+    {
+      "version": "20261201173648",
+      "name": "campus_core"
+    },
+    {
+      "version": "20261201175730",
+      "name": "demo_clock"
+    },
+    {
+      "version": "20261201180028",
+      "name": "transaction_fixes"
+    },
+    {
+      "version": "20261201180158",
+      "name": "packing_interval_fix"
+    },
+    {
+      "version": "20261201181658",
+      "name": "campus_extensions"
+    },
+    {
+      "version": "20261201182440",
+      "name": "signed_demo_payments_and_expiry"
+    },
+    {
+      "version": "20261201182936",
+      "name": "menu_import_and_capacity"
+    },
+    {
+      "version": "20261201183258",
+      "name": "tenant_relationship_guards"
+    },
+    {
+      "version": "20261201183906",
+      "name": "preparation_and_collection_bounds"
+    },
+    {
+      "version": "20261201185903",
+      "name": "admission_error_and_pickup_collision_handling"
+    },
+    {
+      "version": "20261201191815",
+      "name": "unique_public_display_tokens"
+    },
+    {
+      "version": "20261202174807",
+      "name": "phase_ii_discovery_and_invitations"
+    },
+    {
+      "version": "20261202175342",
+      "name": "phase_ii_configured_commerce"
+    },
+    {
+      "version": "20261202175633",
+      "name": "phase_ii_catalogue_expansion"
+    },
+    {
+      "version": "20261202180418",
+      "name": "phase_ii_rewards_ledger"
+    },
+    {
+      "version": "20261202180833",
+      "name": "phase_ii_cart_and_reorder_guards"
+    },
+    {
+      "version": "20261202181427",
+      "name": "phase_ii_operations_and_notifications"
+    },
+    {
+      "version": "20261202183500",
+      "name": "phase_ii_demo_scenarios"
+    },
+    {
+      "version": "20261202185000",
+      "name": "phase_ii_batch_and_counter_guards"
+    },
+    {
+      "version": "20261202190500",
+      "name": "phase_ii_menu_import_assets"
+    },
+    {
+      "version": "20261202191000",
+      "name": "phase_ii_campus_roles"
+    },
+    {
+      "version": "20261202191500",
+      "name": "phase_ii_default_choice_discovery"
+    },
+    {
+      "version": "20261202193000",
+      "name": "phase_ii_sql_hygiene"
+    },
+    {
+      "version": "20261202194000",
+      "name": "phase_ii_real_activity_and_rate_time"
+    },
+    {
+      "version": "20261202194500",
+      "name": "phase_ii_operational_visibility"
+    },
+    {
+      "version": "20261202194700",
+      "name": "api_rate_counter_guard"
+    },
+    {
+      "version": "20261202195000",
+      "name": "phase_ii_partner_schedule_guard"
+    },
+    {
+      "version": "20261202195200",
+      "name": "partner_schedule_dispatch_guard"
+    },
+    {
+      "version": "20261202195500",
+      "name": "phase_ii_drop_release_and_ordering"
+    },
+    {
+      "version": "20261202195800",
+      "name": "legacy_drop_release_compatibility"
+    },
+    {
+      "version": "20261202200500",
+      "name": "phase_ii_cart_revisions"
+    },
+    {
+      "version": "20261202201000",
+      "name": "phase_ii_group_close_serialization"
+    }
+  ],
+  "activeConsumerFoods": 52,
+  "authHttpStatus": 200,
+  "app": {
+    "url": "http://127.0.0.1:5173/",
+    "homeStatus": 200,
+    "catalogueServerRendered": true,
+    "health": {
+      "status": "ok",
+      "database": true,
+      "mode": "private-demo"
+    }
+  },
+  "interactiveBrowser": "Host unavailable; real headless Chromium verified separately. No visible tab opened."
+}

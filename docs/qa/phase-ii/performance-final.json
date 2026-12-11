@@ -1,0 +1,96 @@
+{
+  "phase": "final",
+  "at": "2026-12-02T20:21:50.889Z",
+  "conditions": "Production adapter-node on loopback4173, Chromium,1440x900,no throttling,fresh context per navigation,normal lazy loading,2s resource window,3 runs each anonymous and authenticated QA student. Before/after is specifically root-loading optimization; historical Phase I capture is not a controlled pair.",
+  "records": [
+    {
+      "role": "anonymous",
+      "run": 1,
+      "domContentLoaded": 61.400000002235174,
+      "ttfb": 21.699999999254942,
+      "lcp": 204,
+      "cls": 0.00034681517047646605,
+      "jsTransfer": 62052,
+      "imageTransfer": 945392,
+      "totalTransfer": 1175389,
+      "requests": 44,
+      "overflow": false,
+      "searchLatency": 155.80000000074506
+    },
+    {
+      "role": "anonymous",
+      "run": 2,
+      "domContentLoaded": 67.10000000149012,
+      "ttfb": 23.800000000745058,
+      "lcp": 204,
+      "cls": 0.00034681517047646605,
+      "jsTransfer": 62052,
+      "imageTransfer": 945392,
+      "totalTransfer": 1175389,
+      "requests": 44,
+      "overflow": false,
+      "searchLatency": 167.90000000223517
+    },
+    {
+      "role": "anonymous",
+      "run": 3,
+      "domContentLoaded": 60.19999999925494,
+      "ttfb": 21.400000002235174,
+      "lcp": 228,
+      "cls": 0.00034681517047646605,
+      "jsTransfer": 62052,
+      "imageTransfer": 945392,
+      "totalTransfer": 1175389,
+      "requests": 44,
+      "overflow": false,
+      "searchLatency": 168.5
+    },
+    {
+      "role": "student",
+      "run": 1,
+      "domContentLoaded": 81,
+      "ttfb": 45.69999999925494,
+      "lcp": 204,
+      "cls": 0.0004143550166377315,
+      "jsTransfer": 62052,
+      "imageTransfer": 945392,
+      "totalTransfer": 1179429,
+      "requests": 45,
+      "overflow": false,
+      "searchLatency": 169.30000000074506
+    },
+    {
+      "role": "student",
+      "run": 2,
+      "domContentLoaded": 168.30000000074506,
+      "ttfb": 41.600000001490116,
+      "lcp": 192,
+      "cls": 0.0004143550166377315,
+      "jsTransfer": 62052,
+      "imageTransfer": 945392,
+      "totalTransfer": 1179429,
+      "requests": 45,
+      "overflow": false,
+      "searchLatency": 168.30000000074506
+    },
+    {
+      "role": "student",
+      "run": 3,
+      "domContentLoaded": 76.09999999776483,
+      "ttfb": 42.19999999925494,
+      "lcp": 184,
+      "cls": 0.0004143550166377315,
+      "jsTransfer": 62052,
+      "imageTransfer": 945392,
+      "totalTransfer": 1179429,
+      "requests": 45,
+      "overflow": false,
+      "searchLatency": 153.80000000074506
+    }
+  ],
+  "cohort": {
+    "activeConsumerFoods": 52,
+    "beforeAfterComparison": false,
+    "backgroundWork": "Local typecheck overlapped the initial portion of the final sample; no production-load or speedup inference."
+  }
+}

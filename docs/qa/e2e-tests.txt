@@ -1,0 +1,31 @@
+
+> swiggy-campus-private@0.1.0 test:e2e
+> playwright test
+
+
+Running 14 tests using 1 worker
+
+npm.cmd : (node:36176) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+At line:2 char:1
++ npm.cmd run test:e2e *> .local/e2e-tests.txt; Get-Content .local/e2e- ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ((node:36176) Wa... env being set.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 [chromium] › tests\e2e\accessibility-mobile.spec.ts:3:1 › keyboard skip link and reduced-motion styles work (704ms)
+  ✓   2 [chromium] › tests\e2e\accessibility-mobile.spec.ts:18:1 › touch discovery filters work at a phone viewport without overflow (959ms)
+  ✓   3 [chromium] › tests\e2e\accessibility-mobile.spec.ts:38:1 › camera denial guides an authorized pickup operator to the manual fallback (1.0s)
+  ✓   4 [chromium] › tests\e2e\core.spec.ts:17:1 › responsive discovery, navigation, search and accessibility (3.6s)
+  ✓   5 [chromium] › tests\e2e\core.spec.ts:41:1 › independent student, kitchen, display and pickup sessions complete a real database journey (11.6s)
+  ✓   6 [chromium] › tests\e2e\core.spec.ts:137:1 › exposed informational and workbench routes render and restrict roles (3.1s)
+  ✓   7 [chromium] › tests\e2e\extended.spec.ts:10:1 › favourites, preferences, QuickPick, budget and MCP fixture work (3.8s)
+  ✓   8 [chromium] › tests\e2e\extended.spec.ts:38:1 › Together invitations work across separate accounts and preserve payment privacy (2.6s)
+  ✓   9 [chromium] › tests\e2e\extended.spec.ts:58:1 › merchant schedules a drop, student reserves it, cancellation releases it (3.2s)
+  ✓  10 [chromium] › tests\e2e\extended.spec.ts:86:1 › Twin worker, economics and institutional aggregates render without browser errors (1.6s)
+  ✓  11 [chromium] › tests\e2e\extended.spec.ts:106:1 › offline display becomes safely stale, then reconnects (1.0s)
+  ✓  12 [chromium] › tests\e2e\pwa-pos.spec.ts:10:1 › POS attests cash through the same reservation and signed payment path (1.5s)
+  ✓  13 [chromium] › tests\e2e\pwa-pos.spec.ts:22:1 › merchant reviews and applies a validated menu CSV (1.2s)
+  ✓  14 [chromium] › tests\e2e\pwa-pos.spec.ts:36:1 › production manifest, service worker and private-cache rules are valid (557ms)
+
+  14 passed (38.4s)

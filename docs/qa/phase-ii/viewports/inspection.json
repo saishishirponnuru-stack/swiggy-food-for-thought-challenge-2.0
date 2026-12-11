@@ -1,0 +1,105 @@
+{
+  "at": "2026-12-02T20:20:16.588Z",
+  "scope": "Read-only navigation and viewport capture; screenshots separately inspected by the agent.",
+  "records": [
+    {
+      "name": "home-phone",
+      "role": null,
+      "route": "/",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "pageErrors": []
+    },
+    {
+      "name": "home-desktop",
+      "role": null,
+      "route": "/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "pageErrors": []
+    },
+    {
+      "name": "detail-phone",
+      "role": null,
+      "route": "/vendor/campus-canteen?item=30000000-0000-4000-8000-000000000001",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "pageErrors": []
+    },
+    {
+      "name": "pos-phone",
+      "role": "manager",
+      "route": "/partner/pos",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "pageErrors": []
+    },
+    {
+      "name": "pos-desktop",
+      "role": "manager",
+      "route": "/partner/pos",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "pageErrors": []
+    },
+    {
+      "name": "kitchen-phone",
+      "role": "kitchen",
+      "route": "/kitchen",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "pageErrors": []
+    },
+    {
+      "name": "pickup-phone",
+      "role": "pickup",
+      "route": "/pickup-terminal",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "pageErrors": []
+    },
+    {
+      "name": "display-desktop",
+      "role": "display",
+      "route": "/display",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "pageErrors": []
+    },
+    {
+      "name": "control-phone",
+      "role": "admin",
+      "route": "/control",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "pageErrors": []
+    },
+    {
+      "name": "twin-phone",
+      "role": "admin",
+      "route": "/twin",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "pageErrors": []
+    },
+    {
+      "name": "economics-phone",
+      "role": "admin",
+      "route": "/control/economics",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "pageErrors": []
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+anonymous_journey_id,observation_date,period,channel,arrival_utc,billing_start_utc,billing_end_utc,prep_start_utc,prep_end_utc,ready_utc,handover_utc,abandoned_utc,stockout,observed_or_recalled,notes_no_pii

@@ -1,0 +1,1 @@
+do $$declare source text;begin select pg_get_functiondef('private.commerce_dispatch(text,jsonb)'::regprocedure)into source;execute replace(source,'s-interval ''1 minute'' minute','s-interval ''1 minute'' as minute');end$$;

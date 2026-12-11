@@ -1,0 +1,7 @@
+{"results":[],"message":"db lint","target":{"kind":"local","host":"127.0.0.1","port":56322}}
+Target: local stack (127.0.0.1:56322)
+Linting schema: public
+Linting schema: private
+Linting schema: extensions
+
+No schema errors found

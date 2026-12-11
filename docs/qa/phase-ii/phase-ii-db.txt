@@ -1,0 +1,34 @@
+
+> swiggy-campus-private@0.1.0 test:db:phase2
+> tsx scripts/test-phase-ii-db.ts
+
+PASS Configured price tampering is rejected by the actual admission function
+PASS Unknown or disabled choices are rejected
+PASS Variant inventory and immutable configured snapshot survive reserve/cancel exactly
+PASS Different configurations stay distinct with one conserved per-item ledger event
+PASS Cart nonce replay cannot double-add and changed-payload reuse is rejected
+PASS A failed combination add rolls back every component
+PASS Quantity remains bounded across distinct configurations
+PASS Rewards welcome grant is auditable and cannot be claimed twice
+PASS Reward holds, duplicate signed payment and cancellation conserve the balance
+PASS Rewards limit and available balance are checked in the reservation transaction
+PASS Kitchen collection earns only once from the simulated paid amount
+PASS Before-opening high-budget QuickPick returns genuine 09:10 collection at 08:21
+PASS Closed day and too-short break yield honest distinct explanations
+PASS Group options follow business time; legacy code remains valid and peer data private
+PASS Student cannot change campaigns or read another rewards ledger
+PASS Group dates outside ten minutes to two hours are rejected against the business clock
+PASS Expired invitation and closed owner invitation cannot admit another student
+PASS Expired reward hold releases only reserved credits, without a fake refund grant
+PASS Prepared-food disposal restores redeemed credits without restocking perishable food
+PASS Batch cancellation stops new admission and preserves an existing held order
+PASS Campus configuration rejects students and foreign-vendor targets
+PASS Scenario setup is operator-only, additive and idempotent
+PASS Campus role changes are scoped, audited and cannot self-escalate or grant operator
+PASS Repeated QuickPick checks do not consume rate allowance for internal offers
+PASS Newly received notifications remain newest when business time moves backwards
+PASS Capacity visibility is scoped and uses bounded actual allocated resources
+PASS Merchant issue resolution is audited and cannot bypass refund or order-state transitions
+PASS Partner schedule reductions preserve an existing future checkout commitment
+PASS Cart revisions increase on mutation and checkout clear, but not on nonce replay
+29 passed, 0 failed. All Phase II fixture data rolled back.

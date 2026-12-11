@@ -1,0 +1,9 @@
+npx.cmd : [task] start: Checking project issues
+At line:2 char:1
++ npx.cmd supabase issues --type security --severity warning --fail-on  ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([task] start: Checking project issues:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Target: local stack (127.0.0.1:56322)
+{"issues":[],"checks":[{"type":"security","status":"complete"}],"message":"issues","target":{"kind":"local","host":"127.0.0.1","port":56322}}

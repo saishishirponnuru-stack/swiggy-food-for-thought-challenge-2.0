@@ -1,0 +1,10 @@
+node_modules
+build
+.svelte-kit
+.local
+supabase
+docs/MASTER_SPEC.md
+test-results
+playwright-report
+static/food
+static/fonts

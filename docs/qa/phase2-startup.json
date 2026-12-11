@@ -1,0 +1,209 @@
+{
+  "recordedAt": "2026-12-02T17:11:39.146Z",
+  "scope": "Phase II startup and read-only smoke; no product changes",
+  "commands": [
+    "npm.cmd run db:start",
+    "npm.cmd run dev -- --port 5173 --strictPort"
+  ],
+  "dependencyInstallRun": false,
+  "databaseResetRun": false,
+  "seedRun": false,
+  "migrationApplicationRun": false,
+  "migrationVersionsMatch": true,
+  "services": {
+    "checkedAt": "2026-12-02T17:09:04.520Z",
+    "counts": {
+      "users": 11,
+      "orders": 63,
+      "menu_items": 11,
+      "stock_ledger": 125,
+      "memberships": 11,
+      "migrations": 11
+    },
+    "preserved": {
+      "counts": true,
+      "environment": true,
+      "packageLock": true,
+      "supabaseConfig": true,
+      "migrations": true,
+      "containerIds": true,
+      "databaseVolume": true
+    },
+    "paymentSigningSecretMatchesDatabase": true,
+    "expiryJobs": [
+      {
+        "jobname": "campus-demo-expiry",
+        "active": true
+      }
+    ],
+    "accounts": [
+      {
+        "email": "student@campus.test",
+        "role": "student",
+        "signIn": "pass",
+        "verifiedUser": "pass",
+        "realtime": "SUBSCRIBED"
+      },
+      {
+        "email": "student2@campus.test",
+        "role": "student",
+        "signIn": "pass",
+        "verifiedUser": "pass",
+        "realtime": "not-checked"
+      },
+      {
+        "email": "manager@campus.test",
+        "role": "manager",
+        "signIn": "pass",
+        "verifiedUser": "pass",
+        "realtime": "not-checked"
+      },
+      {
+        "email": "kitchen@campus.test",
+        "role": "kitchen",
+        "signIn": "pass",
+        "verifiedUser": "pass",
+        "realtime": "SUBSCRIBED"
+      },
+      {
+        "email": "pickup@campus.test",
+        "role": "pickup",
+        "signIn": "pass",
+        "verifiedUser": "pass",
+        "realtime": "not-checked"
+      },
+      {
+        "email": "display@campus.test",
+        "role": "display",
+        "signIn": "pass",
+        "verifiedUser": "pass",
+        "realtime": "not-checked"
+      },
+      {
+        "email": "admin@campus.test",
+        "role": "admin",
+        "signIn": "pass",
+        "verifiedUser": "pass",
+        "realtime": "not-checked"
+      },
+      {
+        "email": "operator@campus.test",
+        "role": "operator",
+        "signIn": "pass",
+        "verifiedUser": "pass",
+        "realtime": "not-checked"
+      }
+    ],
+    "catalogue": {
+      "rows": 11,
+      "active": 8
+    },
+    "authHealthHttpStatus": 200,
+    "appHealth": {
+      "httpStatus": 200,
+      "body": {
+        "status": "ok",
+        "database": true,
+        "mode": "private-demo"
+      }
+    },
+    "homepage": {
+      "httpStatus": 200,
+      "serverRenderedCatalogue": true
+    },
+    "containers": [
+      {
+        "name": "supabase_db_SwiggyCampus",
+        "id": "71414febc350ca380d7e0921f3e29a781f1d77c1a086c1ba8842d41c4d2698bf",
+        "state": "running",
+        "health": "healthy",
+        "bindings": {
+          "5432/tcp": [
+            {
+              "HostIp": "127.0.0.1",
+              "HostPort": "56322"
+            }
+          ]
+        },
+        "volumes": [
+          "supabase_db_SwiggyCampus"
+        ],
+        "networks": [
+          "campus_private_local"
+        ]
+      },
+      {
+        "name": "supabase_kong_SwiggyCampus",
+        "id": "c25651bcd2c3dd782020ad99591ed3c893aead65324cfb82ac78b3272f2f4285",
+        "state": "running",
+        "health": "healthy",
+        "bindings": {
+          "8000/tcp": [
+            {
+              "HostIp": "127.0.0.1",
+              "HostPort": "56321"
+            }
+          ]
+        },
+        "volumes": [],
+        "networks": [
+          "campus_private_local"
+        ]
+      },
+      {
+        "name": "supabase_rest_SwiggyCampus",
+        "id": "77408439007daff3cd0b1982c20041974da307c8b780e9989e79143920556e83",
+        "state": "running",
+        "health": "not-configured",
+        "bindings": {},
+        "volumes": [],
+        "networks": [
+          "campus_private_local"
+        ]
+      },
+      {
+        "name": "supabase_realtime_SwiggyCampus",
+        "id": "f66ca831ca0ed3685932382a84945e41fd0cceb8ec7a73fff434054a60df7248",
+        "state": "running",
+        "health": "healthy",
+        "bindings": {},
+        "volumes": [],
+        "networks": [
+          "campus_private_local"
+        ]
+      },
+      {
+        "name": "supabase_auth_SwiggyCampus",
+        "id": "c4e72fd5f4dae7802df26cdc13be4c674208f27935382d4cbe458b814cbba152",
+        "state": "running",
+        "health": "healthy",
+        "bindings": {},
+        "volumes": [],
+        "networks": [
+          "campus_private_local"
+        ]
+      }
+    ]
+  },
+  "browser": {
+    "checkedAt": "2026-12-02T17:10:41.903Z",
+    "browser": "Playwright Chromium (automated headless smoke only; user-visible browser not opened)",
+    "homepageHttpStatus": 200,
+    "catalogueCards": 8,
+    "catalogueHydrated": true,
+    "loginViaApplicationForm": "pass",
+    "httpOnlySessionCookie": true,
+    "ordersPrivateRealtime": "Live updates",
+    "signOut": "pass",
+    "pageErrors": [],
+    "ordersOrCommerceMutated": false
+  },
+  "userVisibleBrowser": {
+    "opened": false,
+    "errors": [
+      "Integrated open_browser_page failed",
+      "Computer Use browser access host unavailable",
+      "Default Windows browser launch rejected by automatic approval review: blocked by policy"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "at": "2026-12-02T20:35:42.142Z",
+  "files": [
+    "README.md",
+    "docs/STATUS.md",
+    "docs/PHASE_II_AUDIT.md",
+    "docs/PHASE_II_PLAN.md",
+    "docs/PHASE_II_ACCEPTANCE.md",
+    "docs/PHASE_II_IMPLEMENTATION_REPORT.md",
+    "docs/PHASE_II_QA.md",
+    "docs/PHASE_II_ENGINEERING.md",
+    "docs/DESIGN_SYSTEM.md",
+    "docs/ASSET_PROVENANCE.md",
+    "docs/QA.md",
+    "docs/ARCHITECTURE.md",
+    "docs/DATA_MODEL.md",
+    "docs/DECISIONS.md",
+    "docs/DEMO_GUIDE.md",
+    "docs/MCP_SETUP.md"
+  ],
+  "localLinks": 221,
+  "broken": 0
+}

@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-06T07:37:45.983Z",
+  "counter": "Counter A",
+  "clock": "Frozen at configured working day, approximately 10:00 IST",
+  "activeCampaign": "Filter coffee break",
+  "errors": [],
+  "health": {
+    "status": "ok",
+    "database": true,
+    "mode": "private-demo"
+  }
+}
