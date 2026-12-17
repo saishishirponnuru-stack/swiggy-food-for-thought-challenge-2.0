@@ -4,12 +4,12 @@
 
 ## Resume the existing local project (PowerShell)
 
-Phase II is implemented and locally verified. See [current status](./docs/STATUS.md), [Phase II report](./docs/PHASE_II_IMPLEMENTATION_REPORT.md), [acceptance and remaining scope](./docs/PHASE_II_ACCEPTANCE.md) and [actual QA evidence](./docs/PHASE_II_QA.md). The older Phase I report/QA remain historical.
+Phase III is implemented and locally verified (6 December 2026). See [current status](./docs/STATUS.md), [Phase III report](./docs/PHASE_III_IMPLEMENTATION_REPORT.md), [Phase III QA evidence](./docs/PHASE_III_QA.md), [demo recording guide](./docs/DEMO_RECORDING_GUIDE.md) and [submission readiness](./docs/SUBMISSION_READINESS.md). The Phase I and Phase II reports/QA remain historical.
 
 Reuse installed dependencies and the existing database. Start Docker Desktop's Linux engine if stopped, then:
 
 ```powershell
-Set-Location C:\Users\saish\SwiggyCampus
+Set-Location <path-to-your-local-checkout>
 npm.cmd run db:start
 npm.cmd run db:migrate
 npm.cmd run dev -- --port 5173 --strictPort
@@ -17,14 +17,14 @@ npm.cmd run dev -- --port 5173 --strictPort
 
 Open **http://127.0.0.1:5173/**; health is **http://127.0.0.1:5173/api/health**. No reinstall, seed or reset is needed for this initialized workspace. Do not launch another process if 5173 already serves this application. The final handoff leaves the production build running there; for production restart use `npm.cmd run build` followed by `npm.cmd start` with `PORT=5173` in the server terminal.
 
-The eight accounts below remain valid. The configured collection label is currently **QA collection counter**. The operator's explicit demo-clock controls and additive scenario preparation are documented in the [walkthrough](./docs/DEMO_GUIDE.md). Existing fictional orders and QA history are retained.
+The eight accounts below remain valid. The canonical outlet is **Counter A**. For a repeatable walkthrough, start at [http://127.0.0.1:5173/demo/start](http://127.0.0.1:5173/demo/start) and follow the [demo recording guide](./docs/DEMO_RECORDING_GUIDE.md); the operator's demo-clock controls and scenario preparation are documented in the [walkthrough](./docs/DEMO_GUIDE.md). Existing fictional orders and QA history are retained.
 
 ## First setup for a new local database only
 
 Prerequisites: Node **24 LTS**, npm, Docker Desktop with its Linux engine running, and enough disk space for Supabase images. Project dependencies are pinned in the npm lockfile. No global npm installation is required. The local setup uses API **56321**, PostgreSQL **56322**, app **5173**; the machine's default Supabase ports were reserved by Windows.
 
 ```powershell
-Set-Location C:\Users\saish\SwiggyCampus
+Set-Location <path-to-your-local-checkout>
 npm.cmd ci
 npm.cmd run db:start
 npm.cmd run db:migrate
@@ -40,7 +40,7 @@ If Docker cannot start, enable the installed Docker Desktop Linux engine and its
 
 ## Fictional accounts
 
-All use password **`CampusDemo!2026`**, and are rejected by the application outside its dedicated local demo configuration.
+All use the seeded local demo password recorded in the private local environment record (not committed here), and are rejected by the application outside its dedicated local demo configuration.
 
 | Email                  | Granted role           | Start              |
 | ---------------------- | ---------------------- | ------------------ |
@@ -115,7 +115,11 @@ Discovery/search, food detail, saved favourites, persistent cart, price acceptan
 
 The live scheduler is conservative, minute-based and transactionally revalidated. The Twin uses a separate simplified chronological event model, with unserved demand and carryover counted. Neither is a calibrated claim of campus impact.
 
-Phase II adds locally served realistic food photography, 48 regular foods plus four scenario foods, server-validated portions/add-ons, canonical cart revisions and lost-response recovery, coherent Budget singles/pairs/triples, copied Together links/codes, funded simulated rewards, refined live operations and reviewed campus configuration. No real money is processed. See [implementation status](./docs/STATUS.md), [current verification and limits](./docs/PHASE_II_QA.md), [private demo guide](./docs/DEMO_GUIDE.md), [architecture](./docs/ARCHITECTURE.md), [MCP access status](./docs/MCP_SETUP.md), [sources](./docs/SOURCES.md) and [research kit](./docs/research/fieldwork.md).
+Phase II added locally served realistic food photography, 48 regular foods plus four scenario foods, server-validated portions/add-ons, canonical cart revisions and lost-response recovery, coherent Budget singles/pairs/triples, copied Together links/codes, funded simulated rewards, refined live operations and reviewed campus configuration. Phase III adds the one-click student demo entry, the authorized operator controller with repeatable working-day scenarios, and the private recording sequence. No real money is processed. See [implementation status](./docs/STATUS.md), [current verification and limits](./docs/PHASE_III_QA.md), [private demo guide](./docs/DEMO_GUIDE.md), [demo recording guide](./docs/DEMO_RECORDING_GUIDE.md), [submission readiness](./docs/SUBMISSION_READINESS.md), [architecture](./docs/ARCHITECTURE.md), [MCP access status](./docs/MCP_SETUP.md), [sources](./docs/SOURCES.md) and [research kit](./docs/research/fieldwork.md).
+
+## Submission status
+
+Prepared for the Swiggy Food for Thought Challenge 2.0 (submission deadline 22 December 2026, 11:59 pm IST): a business-case PDF of up to five slides plus an accessible prototype video walkthrough link. No public deployment, public upload, or submission has been performed from this repository. The prototype and materials must not be published or showcased publicly without prior approval from Swiggy. See [submission readiness](./docs/SUBMISSION_READINESS.md).
 
 ## Important limits
 
